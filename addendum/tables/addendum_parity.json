@@ -1,0 +1,49 @@
+{
+  "all_100pct_parity": true,
+  "passed": 4,
+  "total": 4,
+  "checks": {
+    "addendum_06_p2b_rosen_softcap_counterfactual.csv": {
+      "new": "redo/baseline/versions/v1_4_addendum/tables/addendum_06_p2b_rosen_softcap_counterfactual.csv",
+      "ref": "redo/baseline/versions/v1_4_audit/tables/audit_06_p2b_rosen_softcap_counterfactual.csv",
+      "exact_parity": true,
+      "new_rows": 97,
+      "ref_rows": 97,
+      "cells_checked": 1649,
+      "mismatch_count": 0,
+      "sample_mismatches": []
+    },
+    "addendum_05_voi_telescopic_decomp.csv": {
+      "new": "redo/baseline/versions/v1_4_addendum/tables/addendum_05_voi_telescopic_decomp.csv",
+      "ref": "redo/baseline/versions/v1_4_audit/tables/audit_05_voi_telescopic_decomp.csv",
+      "exact_parity": true,
+      "new_rows": 601,
+      "ref_rows": 601,
+      "cells_checked": 9015,
+      "mismatch_count": 0,
+      "sample_mismatches": []
+    },
+    "addendum_05_06_summary.json": {
+      "new": "redo/baseline/versions/v1_4_addendum/tables/addendum_05_06_summary.json",
+      "ref": "redo/baseline/versions/v1_4_audit/tables/audit_05_06_summary.json",
+      "ignored_keys": [
+        "elapsed_s",
+        "runtime_s",
+        "total_elapsed_s"
+      ],
+      "exact_parity": true,
+      "diff_count": 0,
+      "sample_diffs": []
+    },
+    "addendum_ir_ref_ablation.txt": {
+      "new": "redo/baseline/versions/v1_4_addendum/tables/addendum_ir_ref_ablation.txt",
+      "ref": "thesis_antigr_v2_audit_r3/audit_d3_ablations.txt",
+      "ignored_prefix": "Elapsed:",
+      "exact_parity": true,
+      "new_lines": 30,
+      "ref_lines": 30,
+      "mismatch_count": 0,
+      "sample_mismatches": []
+    }
+  }
+}

@@ -1,0 +1,15 @@
+stratum,team_count,n_projects,charter,n_real_mechanisms_evaluated,n_Admissible,n_Conditional,n_Prohibited,n_Abstain,Best_Admissible_Mech,Best_Admissible_Mean_J_sys,Best_Prohibited_Mech,Best_Prohibited_Mean_J_sys,Stratum_Mean_Temptation_Gap_NCU,Per_Project_Mean_Temptation_Gap_NCU,Best_Admissible_astar_Mech,Best_Admissible_astar_Mean_J_sys,Best_Prohibited_astar_Mech,Best_Prohibited_astar_Mean_J_sys,Stratum_Mean_Gap_astar_NCU
+Set1_Synthetic_14,3,14,C1_Centralized_Mandate,31,5,0,26,0,B6b1_Proactive_SAA,70.75248,Focal_Untolled_Stack_Opt,70.5852,0.16728,0.14437,B6b1_Proactive_SAA,70.75248,Focal_Untolled_Stack_Opt,70.5852,0.16728
+Set1_Synthetic_14,3,14,C2_Autonomous_Pricing_NoFocal,31,6,0,25,0,2D_TauSigma_Pess,92.13945,Focal_Untolled_Stack_Opt,70.5852,21.55425,11.93343,2D_TauSigma_Pess,72.58746,Focal_Untolled_Stack_Opt,70.5852,2.00226
+Set1_Synthetic_14,3,14,C3_Autonomous_NamedQuota_PersTax,31,13,0,18,0,NamedModeCap,70.75248,Focal_Untolled_Stack_Opt,70.5852,0.16728,0.40605,NamedModeCap,70.75248,Focal_Untolled_Stack_Opt,70.5852,0.16728
+Set1_Synthetic_14,3,14,C3b_Autonomous_NamedQuota_WBB,31,14,0,17,0,NamedModeCap,70.75248,Focal_Untolled_Stack_Opt,70.5852,0.16728,0.35548,NamedModeCap,70.75248,Focal_Untolled_Stack_Opt,70.5852,0.16728
+Set1_Synthetic_14,3,14,C3m_Autonomous_NamedQuota_MonotoneFocal,31,21,0,10,0,Focal_Untolled_Stack_Opt,70.5852,B6b1_Proactive_SAA,70.75248,-0.16728,-0.09381,Focal_Untolled_Stack_Opt,70.5852,B6b1_Proactive_SAA,70.75248,-0.16728
+Set1_Synthetic_14,3,14,C4_WeakEvidence_Conditional,31,0,0,9,22,—,,B6b1_Proactive_SAA,70.75248,,,—,,B6b1_Proactive_SAA,70.75248,
+Set1_Synthetic_14,3,14,C5_ConflictingEvidence_Abstain,31,0,0,0,31,—,,—,,,,—,,—,,
+Set5_Software_All_16,3,16,C1_Centralized_Mandate,31,5,0,26,0,B6b1_Proactive_SAA,79.8591,NamedModeCap,79.64858,0.21051,-0.68194,B6b1_Proactive_SAA,79.8591,MinEps_GNE_Opt,78.3655,1.4936
+Set5_Software_All_16,3,16,C2_Autonomous_Pricing_NoFocal,31,6,0,25,0,1D_Tau_Pess,97.30497,NamedModeCap,79.64858,17.65638,17.2882,2D_TauSigma_Pess,81.5142,MinEps_GNE_Opt,78.3655,3.1487
+Set5_Software_All_16,3,16,C3_Autonomous_NamedQuota_PersTax,31,13,0,18,0,NamedModeCap,79.64858,Focal_AdminBan_Opt,79.67548,-0.0269,0.8365,NamedModeCap,79.64858,MinEps_GNE_Opt,78.3655,1.28308
+Set5_Software_All_16,3,16,C3b_Autonomous_NamedQuota_WBB,31,14,0,17,0,NamedModeCap,79.64858,Focal_AdminBan_Opt,79.67548,-0.0269,0.8365,NamedModeCap,79.64858,MinEps_GNE_Opt,78.3655,1.28308
+Set5_Software_All_16,3,16,C3m_Autonomous_NamedQuota_MonotoneFocal,31,21,0,10,0,NamedModeCap,79.64858,NamedQuota_PersTax_NonNegTau_WBB_IR,79.67548,-0.0269,0.8365,NamedModeCap,79.64858,MinEps_GNE_Opt,78.3655,1.28308
+Set5_Software_All_16,3,16,C4_WeakEvidence_Conditional,31,0,0,9,22,—,,B6b1_Proactive_SAA,79.8591,,,—,,MinEps_GNE_Opt,78.3655,
+Set5_Software_All_16,3,16,C5_ConflictingEvidence_Abstain,31,0,0,0,31,—,,—,,,,—,,—,,

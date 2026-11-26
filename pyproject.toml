@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "risk-aware-software-scheduling"
+version = "1.4.0"
+description = "Evidence-based hierarchical game-theoretic framework with team-specific capacity caps (NamedModeCap) for risk-aware multi-skill software project scheduling under uncertainty."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Dang Thanh Long" },
+]
+keywords = [
+  "project-scheduling",
+  "ms-rcpsp",
+  "game-theory",
+  "stackelberg",
+  "cvar",
+  "mechanism-design",
+]
+dependencies = [
+  "numpy>=2.0.0",
+  "scipy>=1.14.0",
+  "shapely>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+analysis = [
+  "matplotlib>=3.9.0",
+  "statsmodels>=0.14.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"

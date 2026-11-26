@@ -1,0 +1,133 @@
+{
+  "extractor_version": "v1.3.0",
+  "wip_target_formula": "exact_within_sprint_sweep_line_integral_dt_over_ct",
+  "sql_file_bytes": 4313856480,
+  "extract_seconds": 231.82,
+  "included_projects": [
+    "DM",
+    "STL",
+    "XD",
+    "MESOS",
+    "MULE"
+  ],
+  "excluded_projects": [
+    "MDL"
+  ],
+  "mdl_total_issues": 66741,
+  "mdl_inprog_gt0": 1582,
+  "mdl_inprog_gt0_pct": 2.3704,
+  "mdl_zero_or_null_pct": 97.6296,
+  "excluded_mdl_reason": "1582/66741 (2.37%) of MDL issues have In_Progress_Minutes > 0 (97.63% zero/NULL)",
+  "mdl_count_in_output": 0,
+  "zero_post_start_fields_in_decision_inputs": true,
+  "sp_changed_leakage_pct": 0.0,
+  "creation_after_start_leakage_pct": 0.0,
+  "estimation_after_start_leakage_pct": 0.0,
+  "post_start_sp_leakage_in_output_pct": 0.0,
+  "post_start_sprint_scope_creep_in_option_a_pct": 0.0,
+  "post_start_fs_edges_in_output_pct": 0.0,
+  "prelim_candidate_pool_size": 5140,
+  "post_start_sp_dropped": 842,
+  "post_start_sp_by_project": {
+    "XD": 1,
+    "MESOS": 325,
+    "STL": 29,
+    "DM": 267,
+    "MULE": 220
+  },
+  "post_start_sprint_scope_creep_dropped": 1291,
+  "post_start_sprint_scope_creep_by_project": {
+    "XD": 104,
+    "MESOS": 442,
+    "STL": 28,
+    "DM": 506,
+    "MULE": 211
+  },
+  "post_start_sprint_median_latency_hours": 92.58,
+  "post_start_sp_and_sprint_overlap": 596,
+  "post_start_sp_or_sprint_union_dropped": 1537,
+  "pre_start_feature_reconstructions_on_prelim": {
+    "Assignee_total_post_mut": 1435,
+    "Assignee_NULL_at_t0": 893,
+    "Assignee_reassigned_known_uid": 367,
+    "Assignee_reassigned_unknown_user": 175,
+    "Component_post_mut": 365,
+    "Priority_post_mut": 384,
+    "IssueType_post_mut": 375,
+    "description_post_mut": 453
+  },
+  "fs_edges_audit": {
+    "prelim_fs_links_total": 133,
+    "post_start_fs_edges_dropped": 8,
+    "pre_start_logged_fs_edges": 125,
+    "unlogged_fs_edges_retained": 0,
+    "option_a_clean_fs_edges_total": 79,
+    "option_b_clean_fs_edges_total": 98
+  },
+  "option_a_clean_issues": 3603,
+  "option_a_ws_positive_issues": 2917,
+  "option_a_zero_ws_total": 686,
+  "option_a_zero_ws_breakdown": {
+    "worked_strictly_before_sprint_start": 312,
+    "worked_strictly_after_sprint_end": 349,
+    "other_non_overlap": 25
+  },
+  "option_a_per_project_issues": {
+    "XD": 636,
+    "MESOS": 218,
+    "STL": 382,
+    "DM": 1558,
+    "MULE": 809
+  },
+  "option_a_per_project_ws_positive": {
+    "XD": 530,
+    "MESOS": 142,
+    "STL": 338,
+    "DM": 1165,
+    "MULE": 742
+  },
+  "option_b_clean_issues": 4298,
+  "option_b_ws_positive_issues": 3480,
+  "option_b_zero_ws_total": 818,
+  "option_b_zero_ws_breakdown": {
+    "worked_strictly_before_sprint_start": 389,
+    "worked_strictly_after_sprint_end": 388,
+    "other_non_overlap": 41
+  },
+  "option_b_per_project_ws_positive": {
+    "XD": 630,
+    "MESOS": 254,
+    "STL": 348,
+    "DM": 1418,
+    "MULE": 830
+  },
+  "v11_approx_vs_v12_exact_ws_integral_audit": {
+    "n_ws_positive": 2917,
+    "n_diff_gt_1pct": 660,
+    "pct_diff_gt_1pct": 22.63,
+    "n_diff_gt_10pct": 352,
+    "max_abs_diff_days": 9.34581
+  },
+  "trap_filter_counts": {
+    "drop_creation_gt_sprint_start": 4083,
+    "drop_sp_changed_after_est": 2378,
+    "drop_non_agile_sprint_gt60d": 66,
+    "drop_missing_sprint_dates": 6
+  },
+  "link_category_counts": {
+    "Depend_FS_tgt_to_src": 14,
+    "NonPrecedence_Other": 76,
+    "Blocks_FS": 114,
+    "Required_FS_tgt_to_src": 2,
+    "Hierarchy_ParentChild": 11,
+    "Gantt_SS": 1,
+    "Gantt_FS": 3,
+    "Gantt_SF": 2,
+    "Gantt_FF": 1
+  },
+  "clean_dag_sprints_count": 573,
+  "clean_dag_sprints_option_b_count": 670,
+  "cyclic_sprints_excluded_count": 1,
+  "kahn_dag_pass_pct_of_retained": 100.0,
+  "wip_changelog_coverage_pct": 100.0
+}

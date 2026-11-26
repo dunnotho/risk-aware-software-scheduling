@@ -1,0 +1,80 @@
+{
+  "vendor_kernel_sha256": "50858c5375071847898ae991846db20a8062d888f30652109af1092184ee1d43",
+  "vendor_conformance_passed": 90,
+  "vendor_conformance_total": 90,
+  "real_implemented_mechanisms_count": 33,
+  "dummy_mechanisms_count": 0,
+  "abstract_8family_gamma_by_charter": {
+    "C1_Centralized_Mandate": {
+      "Centralized": "Admissible",
+      "DCOP": "Prohibited",
+      "NE": "Prohibited",
+      "GNE": "Prohibited",
+      "vGNE": "Prohibited",
+      "Stackelberg": "Prohibited",
+      "Stackelberg-GNE": "Prohibited",
+      "Info-aware": "Prohibited"
+    },
+    "C2_Autonomous_Pricing_NoFocal": {
+      "Centralized": "Admissible",
+      "DCOP": "Prohibited",
+      "NE": "Prohibited",
+      "GNE": "Prohibited",
+      "vGNE": "Prohibited",
+      "Stackelberg": "Admissible",
+      "Stackelberg-GNE": "Admissible",
+      "Info-aware": "Abstain"
+    },
+    "C3_Autonomous_NamedQuota_PersTax": {
+      "Centralized": "Admissible",
+      "DCOP": "Prohibited",
+      "NE": "Prohibited",
+      "GNE": "Prohibited",
+      "vGNE": "Prohibited",
+      "Stackelberg": "Admissible",
+      "Stackelberg-GNE": "Admissible",
+      "Info-aware": "Abstain"
+    },
+    "C3b_Autonomous_NamedQuota_WBB": {
+      "Centralized": "Admissible",
+      "DCOP": "Prohibited",
+      "NE": "Prohibited",
+      "GNE": "Prohibited",
+      "vGNE": "Prohibited",
+      "Stackelberg": "Admissible",
+      "Stackelberg-GNE": "Admissible",
+      "Info-aware": "Abstain"
+    },
+    "C3m_Autonomous_NamedQuota_MonotoneFocal": {
+      "Centralized": "Admissible",
+      "DCOP": "Prohibited",
+      "NE": "Prohibited",
+      "GNE": "Prohibited",
+      "vGNE": "Prohibited",
+      "Stackelberg": "Admissible",
+      "Stackelberg-GNE": "Admissible",
+      "Info-aware": "Abstain"
+    },
+    "C4_WeakEvidence_Conditional": {
+      "Centralized": "Admissible",
+      "DCOP": "Abstain",
+      "NE": "Conditional",
+      "GNE": "Prohibited",
+      "vGNE": "Prohibited",
+      "Stackelberg": "Prohibited",
+      "Stackelberg-GNE": "Prohibited",
+      "Info-aware": "Abstain"
+    },
+    "C5_ConflictingEvidence_Abstain": {
+      "Centralized": "Abstain",
+      "DCOP": "Abstain",
+      "NE": "Abstain",
+      "GNE": "Abstain",
+      "vGNE": "Abstain",
+      "Stackelberg": "Abstain",
+      "Stackelberg-GNE": "Abstain",
+      "Info-aware": "Abstain"
+    }
+  },
+  "note": "All 29 real mechanisms in v1.3 have coupled multi-skill feasibility (A3.2, C=True) and belong to Centralized / GNE / Stackelberg-GNE, hence exercise Admissible / Prohibited / Abstain (Conditional=0 on real coupled mechanisms). Abstract 8-family kernel conformance confirms official EACGR v1.2.1 supports all 4 statuses including NE -> Conditional under C4 without inflating the mechanism catalog."
+}

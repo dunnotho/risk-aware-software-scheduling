@@ -1,0 +1,544 @@
+{
+  "real_mechanism_catalog_size": 33,
+  "unimplemented_dummies_count": 0,
+  "pre_solver_gating_verified": true,
+  "charters": {
+    "C1_Centralized_Mandate": {
+      "solver_groups_enabled": {
+        "run_centralized": true,
+        "run_gne_baselines": false,
+        "run_pricing_1d_2d": false,
+        "run_named_quota": false,
+        "run_b6b2": true
+      },
+      "n_admissible_real": 5,
+      "n_conditional_real": 0,
+      "n_prohibited_real": 28,
+      "n_abstain_real": 0,
+      "allowed_mechanisms": [
+        "B0_Det_MSRCPSP",
+        "B6a_CCPM_RSEM",
+        "B6b1_Proactive_SAA",
+        "B6b2_Reactive_2Stage",
+        "B6b2_Reactive_SAA_S1"
+      ],
+      "blocked_mechanisms_count": 28
+    },
+    "C2_Autonomous_Pricing_NoFocal": {
+      "solver_groups_enabled": {
+        "run_centralized": false,
+        "run_gne_baselines": true,
+        "run_pricing_1d_2d": true,
+        "run_named_quota": false,
+        "run_b6b2": false
+      },
+      "n_admissible_real": 8,
+      "n_conditional_real": 0,
+      "n_prohibited_real": 25,
+      "n_abstain_real": 0,
+      "allowed_mechanisms": [
+        "Untolled_Stack_Pess",
+        "AdminBan_Pess",
+        "AdminBan_Unique",
+        "1D_Tau_Pess",
+        "1D_Tau_Unique",
+        "2D_TauSigma_Pess",
+        "2D_TauSigma_Unique",
+        "2D_TauSigma_Unique_IR"
+      ],
+      "blocked_mechanisms_count": 25
+    },
+    "C3_Autonomous_NamedQuota_PersTax": {
+      "solver_groups_enabled": {
+        "run_centralized": false,
+        "run_gne_baselines": true,
+        "run_pricing_1d_2d": true,
+        "run_named_quota": true,
+        "run_b6b2": false
+      },
+      "n_admissible_real": 15,
+      "n_conditional_real": 0,
+      "n_prohibited_real": 18,
+      "n_abstain_real": 0,
+      "allowed_mechanisms": [
+        "Untolled_Stack_Pess",
+        "AdminBan_Pess",
+        "AdminBan_Unique",
+        "1D_Tau_Pess",
+        "1D_Tau_Unique",
+        "2D_TauSigma_Pess",
+        "2D_TauSigma_Unique",
+        "2D_TauSigma_Unique_IR",
+        "NamedQuota_Only",
+        "NamedQuota_Plus_AdminBan",
+        "NamedQuota_PersTax_NonNegTau",
+        "NamedQuota_PersTax_NonNegTau_IR",
+        "NamedQuota_PersTax_Unconstrained",
+        "NamedQuota_PersTax_Unconstrained_IR",
+        "NamedModeCap"
+      ],
+      "blocked_mechanisms_count": 18
+    },
+    "C3b_Autonomous_NamedQuota_WBB": {
+      "solver_groups_enabled": {
+        "run_centralized": false,
+        "run_gne_baselines": true,
+        "run_pricing_1d_2d": true,
+        "run_named_quota": true,
+        "run_b6b2": false
+      },
+      "n_admissible_real": 16,
+      "n_conditional_real": 0,
+      "n_prohibited_real": 17,
+      "n_abstain_real": 0,
+      "allowed_mechanisms": [
+        "Untolled_Stack_Pess",
+        "AdminBan_Pess",
+        "AdminBan_Unique",
+        "1D_Tau_Pess",
+        "1D_Tau_Unique",
+        "2D_TauSigma_Pess",
+        "2D_TauSigma_Unique",
+        "2D_TauSigma_Unique_IR",
+        "NamedQuota_Only",
+        "NamedQuota_Plus_AdminBan",
+        "NamedQuota_PersTax_NonNegTau",
+        "NamedQuota_PersTax_NonNegTau_IR",
+        "NamedQuota_PersTax_NonNegTau_WBB_IR",
+        "NamedQuota_PersTax_Unconstrained",
+        "NamedQuota_PersTax_Unconstrained_IR",
+        "NamedModeCap"
+      ],
+      "blocked_mechanisms_count": 17
+    },
+    "C3m_Autonomous_NamedQuota_MonotoneFocal": {
+      "solver_groups_enabled": {
+        "run_centralized": false,
+        "run_gne_baselines": true,
+        "run_pricing_1d_2d": true,
+        "run_named_quota": true,
+        "run_b6b2": false
+      },
+      "n_admissible_real": 23,
+      "n_conditional_real": 0,
+      "n_prohibited_real": 10,
+      "n_abstain_real": 0,
+      "allowed_mechanisms": [
+        "Untolled_Stack_Opt",
+        "Untolled_Stack_Pess",
+        "Stackelberg_MinEps_Opt",
+        "AdminBan_Opt",
+        "AdminBan_Pess",
+        "AdminBan_Unique",
+        "1D_Tau_Opt",
+        "1D_Tau_Pess",
+        "1D_Tau_Unique",
+        "2D_TauSigma_Opt",
+        "2D_TauSigma_Pess",
+        "2D_TauSigma_Unique",
+        "2D_TauSigma_Unique_IR",
+        "NamedQuota_Only",
+        "NamedQuota_Plus_AdminBan",
+        "NamedQuota_PersTax_NonNegTau",
+        "NamedQuota_PersTax_NonNegTau_IR",
+        "NamedQuota_PersTax_Unconstrained",
+        "NamedQuota_PersTax_Unconstrained_IR",
+        "NamedModeCap",
+        "Focal_AdminBan_Opt",
+        "Focal_Untolled_Stack_Opt",
+        "Focal_FirstBest"
+      ],
+      "blocked_mechanisms_count": 10
+    },
+    "C4_WeakEvidence_Conditional": {
+      "solver_groups_enabled": {
+        "run_centralized": false,
+        "run_gne_baselines": false,
+        "run_pricing_1d_2d": false,
+        "run_named_quota": false,
+        "run_b6b2": false
+      },
+      "n_admissible_real": 0,
+      "n_conditional_real": 0,
+      "n_prohibited_real": 9,
+      "n_abstain_real": 24,
+      "allowed_mechanisms": [],
+      "blocked_mechanisms_count": 33
+    },
+    "C5_ConflictingEvidence_Abstain": {
+      "solver_groups_enabled": {
+        "run_centralized": false,
+        "run_gne_baselines": false,
+        "run_pricing_1d_2d": false,
+        "run_named_quota": false,
+        "run_b6b2": false
+      },
+      "n_admissible_real": 0,
+      "n_conditional_real": 0,
+      "n_prohibited_real": 0,
+      "n_abstain_real": 33,
+      "allowed_mechanisms": [],
+      "blocked_mechanisms_count": 33
+    }
+  },
+  "charters_by_k": {
+    "K3": {
+      "C1_Centralized_Mandate": {
+        "solver_groups_enabled": {
+          "run_centralized": true,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": true
+        },
+        "n_admissible_real": 5,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 28,
+        "n_abstain_real": 0,
+        "allowed_mechanisms": [
+          "B0_Det_MSRCPSP",
+          "B6a_CCPM_RSEM",
+          "B6b1_Proactive_SAA",
+          "B6b2_Reactive_2Stage",
+          "B6b2_Reactive_SAA_S1"
+        ],
+        "blocked_mechanisms_count": 28
+      },
+      "C2_Autonomous_Pricing_NoFocal": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 8,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 25,
+        "n_abstain_real": 0,
+        "allowed_mechanisms": [
+          "Untolled_Stack_Pess",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR"
+        ],
+        "blocked_mechanisms_count": 25
+      },
+      "C3_Autonomous_NamedQuota_PersTax": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 15,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 18,
+        "n_abstain_real": 0,
+        "allowed_mechanisms": [
+          "Untolled_Stack_Pess",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "NamedQuota_Only",
+          "NamedQuota_Plus_AdminBan",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedModeCap"
+        ],
+        "blocked_mechanisms_count": 18
+      },
+      "C3b_Autonomous_NamedQuota_WBB": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 16,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 17,
+        "n_abstain_real": 0,
+        "allowed_mechanisms": [
+          "Untolled_Stack_Pess",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "NamedQuota_Only",
+          "NamedQuota_Plus_AdminBan",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_NonNegTau_WBB_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedModeCap"
+        ],
+        "blocked_mechanisms_count": 17
+      },
+      "C3m_Autonomous_NamedQuota_MonotoneFocal": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 23,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 10,
+        "n_abstain_real": 0,
+        "allowed_mechanisms": [
+          "Untolled_Stack_Opt",
+          "Untolled_Stack_Pess",
+          "Stackelberg_MinEps_Opt",
+          "AdminBan_Opt",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "1D_Tau_Opt",
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Opt",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "NamedQuota_Only",
+          "NamedQuota_Plus_AdminBan",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedModeCap",
+          "Focal_AdminBan_Opt",
+          "Focal_Untolled_Stack_Opt",
+          "Focal_FirstBest"
+        ],
+        "blocked_mechanisms_count": 10
+      },
+      "C4_WeakEvidence_Conditional": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 0,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 9,
+        "n_abstain_real": 24,
+        "allowed_mechanisms": [],
+        "blocked_mechanisms_count": 33
+      },
+      "C5_ConflictingEvidence_Abstain": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 0,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 0,
+        "n_abstain_real": 33,
+        "allowed_mechanisms": [],
+        "blocked_mechanisms_count": 33
+      }
+    },
+    "K4": {
+      "C1_Centralized_Mandate": {
+        "solver_groups_enabled": {
+          "run_centralized": true,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": true
+        },
+        "n_admissible_real": 5,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 28,
+        "n_abstain_real": 0,
+        "allowed_mechanisms": [
+          "B0_Det_MSRCPSP",
+          "B6a_CCPM_RSEM",
+          "B6b1_Proactive_SAA",
+          "B6b2_Reactive_2Stage",
+          "B6b2_Reactive_SAA_S1"
+        ],
+        "blocked_mechanisms_count": 28
+      },
+      "C2_Autonomous_Pricing_NoFocal": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 8,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 25,
+        "n_abstain_real": 0,
+        "allowed_mechanisms": [
+          "Untolled_Stack_Pess",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR"
+        ],
+        "blocked_mechanisms_count": 25
+      },
+      "C3_Autonomous_NamedQuota_PersTax": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 15,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 18,
+        "n_abstain_real": 0,
+        "allowed_mechanisms": [
+          "Untolled_Stack_Pess",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "NamedQuota_Only",
+          "NamedQuota_Plus_AdminBan",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedModeCap"
+        ],
+        "blocked_mechanisms_count": 18
+      },
+      "C3b_Autonomous_NamedQuota_WBB": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 16,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 17,
+        "n_abstain_real": 0,
+        "allowed_mechanisms": [
+          "Untolled_Stack_Pess",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "NamedQuota_Only",
+          "NamedQuota_Plus_AdminBan",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_NonNegTau_WBB_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedModeCap"
+        ],
+        "blocked_mechanisms_count": 17
+      },
+      "C3m_Autonomous_NamedQuota_MonotoneFocal": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 23,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 10,
+        "n_abstain_real": 0,
+        "allowed_mechanisms": [
+          "Untolled_Stack_Opt",
+          "Untolled_Stack_Pess",
+          "Stackelberg_MinEps_Opt",
+          "AdminBan_Opt",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "1D_Tau_Opt",
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Opt",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "NamedQuota_Only",
+          "NamedQuota_Plus_AdminBan",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedModeCap",
+          "Focal_AdminBan_Opt",
+          "Focal_Untolled_Stack_Opt",
+          "Focal_FirstBest"
+        ],
+        "blocked_mechanisms_count": 10
+      },
+      "C4_WeakEvidence_Conditional": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 0,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 9,
+        "n_abstain_real": 24,
+        "allowed_mechanisms": [],
+        "blocked_mechanisms_count": 33
+      },
+      "C5_ConflictingEvidence_Abstain": {
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "n_admissible_real": 0,
+        "n_conditional_real": 0,
+        "n_prohibited_real": 0,
+        "n_abstain_real": 33,
+        "allowed_mechanisms": [],
+        "blocked_mechanisms_count": 33
+      }
+    }
+  }
+}

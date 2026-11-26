@@ -1,0 +1,32 @@
+{
+  "H1a": {
+    "cells_passing": 4,
+    "of": 4,
+    "success": true
+  },
+  "H1b": {
+    "cells_passing": 4,
+    "of": 4,
+    "success": true
+  },
+  "H2": {
+    "cells_PersTax_better": 0,
+    "cells_NamedModeCap_better": 0,
+    "success": false
+  },
+  "H3": {
+    "cells_passing": 2,
+    "of": 4,
+    "success": false
+  },
+  "H4": {
+    "cells_passing": 2,
+    "of": 4,
+    "success": false
+  },
+  "H2-TOST": {
+    "cells_passing": 4,
+    "of": 4,
+    "success": true
+  }
+}

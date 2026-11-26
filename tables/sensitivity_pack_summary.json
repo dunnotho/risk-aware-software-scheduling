@@ -1,0 +1,10 @@
+{
+  "bayes_voi_wall_s": 2312.14,
+  "bayes_voi_rows": 5760,
+  "bayes_voi_host": "worker-bbim (desktop-bbim84e, i5-1334U, Python 3.14.3, numpy 2.4.4, scipy 1.17.1)",
+  "risk_construct_set5_wall_s": 998.47,
+  "risk_construct_set1_wall_s": 832.04,
+  "risk_construct_set1_host": "worker-bbim (desktop-bbim84e, i5-1334U, Python 3.14.3, numpy 2.4.4, scipy 1.17.1)",
+  "risk_construct_set5_host": "desktop-vvr8uc0 (i5-13400, Python 3.14.3, numpy 2.4.4, scipy 1.17.1)",
+  "risk_construct_rows": 720
+}

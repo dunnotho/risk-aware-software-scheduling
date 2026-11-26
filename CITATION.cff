@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this research codebase or experimental artifacts, please cite the thesis below."
+type: software
+title: "Risk-Aware Software Project Scheduling under Uncertainty: An Evidence-Based Hierarchical Game-Theoretic Framework with Team-Specific Capacity Caps"
+version: "1.4.0-thesis-final"
+date-released: "2026-11-26"
+license: MIT
+authors:
+  - family-names: "Dang"
+    given-names: "Thanh Long"
+    affiliation: "Faculty of Information Technology, School of Technology, National Economics University (FIT-NEU), Hanoi, Vietnam"
+keywords:
+  - software project scheduling
+  - multi-skill RCPSP
+  - Stackelberg games
+  - generalized Nash equilibrium
+  - coherent risk measures
+  - CVaR
+  - mechanism design
+  - TAWOS
+  - MSLIB
+preferred-citation:
+  type: thesis
+  title: "Lập lịch dự án phần mềm có xét rủi ro dưới bất định: Khung lý thuyết trò chơi phân cấp dựa trên bằng chứng và cơ chế giới hạn năng lực theo đội"
+  authors:
+    - family-names: "Dang"
+      given-names: "Thanh Long"
+  year: 2026
+  month: 11
+  institution:
+    name: "National Economics University (NEU)"
+    department: "Faculty of Information Technology, School of Technology"
+    city: "Hanoi"
+    country: "VN"

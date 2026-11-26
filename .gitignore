@@ -1,0 +1,37 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large third-party raw datasets (download via data/raw/README.md)
+data/raw/TAWOS/
+data/raw/MSLIB_v2_2/
+*.sql
+*.sql.zip
+*.msrcp
+
+# Runtime logs & local queue artifacts
+logs/
+addendum/logs/
+queue/
+*.log
+*.lock
+tmp/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

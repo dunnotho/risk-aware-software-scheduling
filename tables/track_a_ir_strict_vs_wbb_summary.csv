@@ -1,0 +1,9 @@
+cohort,lambda,mechanism,budget_balance_mode,in_sample_states,in_sample_pareto_ir_ok,in_sample_pareto_ir_pct,in_sample_wbb_feasible_pct,in_sample_leader_ir_viol_pct,OOS_TeamHarm_Raw_mean,OOS_TeamHarm_Reb_mean,OOS_Backfire_Reb_minus_Raw,OOS_Projects_Backfired,OOS_Projects_Backfired_With_EqShift,OOS_LeaderHarm_Reb_mean,OOS_Team_IR_OK,OOS_Leader_IR_OK,OOS_Leader_IR_Viol_pct,OOS_Joint_Pareto_IR_OK,OOS_Joint_Pareto_IR_pct
+TrackA_2H_ALL,0,2D_TauSigma_Unique_IR,Strict_BB,48,24/48,50.0,91.67,47.92,10.75043,18.17169,7.42126,15/16,14/16,5.75149,0/32,24/32,25.0,0/32,0.0
+TrackA_2H_ALL,0,NamedQuota_PersTax_NonNegTau_IR,Strict_BB,48,35/48,72.92,100.0,27.08,15.02195,17.58907,2.56712,8/16,0/16,1.20146,0/32,28/32,12.5,0/32,0.0
+TrackA_2H_ALL,0,NamedQuota_PersTax_NonNegTau_WBB_IR,Weak_BB,48,48/48,100.0,100.0,0.0,15.02195,17.73906,2.7171,9/16,0/16,0.0,0/32,32/32,0.0,0/32,0.0
+TrackA_2H_ALL,0,NamedQuota_PersTax_Unconstrained_IR,Strict_BB,48,34/48,70.83,100.0,29.17,15.43049,17.53089,2.10041,8/16,0/16,1.20146,0/32,28/32,12.5,0/32,0.0
+TrackA_2H_ALL,1/4,2D_TauSigma_Unique_IR,Strict_BB,48,16/48,33.33,87.5,62.5,15.84886,24.60982,8.76096,13/16,12/16,6.16705,0/32,23/32,28.12,0/32,0.0
+TrackA_2H_ALL,1/4,NamedQuota_PersTax_NonNegTau_IR,Strict_BB,48,24/48,50.0,93.75,47.92,24.74931,28.45073,3.70141,7/16,1/16,2.59612,0/32,28/32,12.5,0/32,0.0
+TrackA_2H_ALL,1/4,NamedQuota_PersTax_NonNegTau_WBB_IR,Weak_BB,48,45/48,93.75,93.75,0.0,24.74931,28.40669,3.65738,10/16,1/16,0.0,0/32,32/32,0.0,0/32,0.0
+TrackA_2H_ALL,1/4,NamedQuota_PersTax_Unconstrained_IR,Strict_BB,48,22/48,45.83,97.92,54.17,24.47296,27.01971,2.54675,8/16,1/16,2.64206,0/32,27/32,15.62,0/32,0.0

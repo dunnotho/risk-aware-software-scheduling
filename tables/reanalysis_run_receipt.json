@@ -1,0 +1,166 @@
+{
+  "tool": "v1_4/tools/reanalysis_v13_tables.py",
+  "python": "3.14.3",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "statsmodels": "not installed in this interpreter; analytic profile-REML used (validated by reml_self_test)",
+  "inputs_dir": "redo/baseline/versions/v1_3/tables (read-only)",
+  "input_sha256": {
+    "track_b_mslib_by_project.csv": "1cab1e40ec1291fe296a9efd8f898cee2df1dbfd898ac59c2b4aa3f93fdc650f",
+    "track_b_calibrated_by_project.csv": "1d212a3c24bbb1305a61d89aa866570740c912c921f81ce501ca5167e7af498c",
+    "track_a_tawos_by_sprint.csv": "4e765632c22c42393dcd4ed6d15bfdd362862ffa9882d0f51b8642f8cac9617d",
+    "track_b_holdout_set1_15_28_wilcoxon.csv": "0b215a41eacc1c09037fae7345ccb70e6d34cf9463002df80605e9e0c656e9aa",
+    "track_b_mslib_wilcoxon_comparisons.csv": "c6ca502623ae791f21bc81ebc6c061b4d05d9059e53253387a334cb8c1c22af9",
+    "track_b_calibrated_wilcoxon_comparisons.csv": "97450b0c67f9b22341e0252bf3a11bbd6da5409e3041cb656962b1067ebb3707",
+    "track_a_wilcoxon_comparisons.csv": "acfa0a2d0bc7a7c47ec04a5e6af6911f2e34f897c747d8ada31869bd031cfe74",
+    "track_a_realized_wilcoxon.csv": "1bed066071da9a4b4839ddec3fc857f5e9b9cb78ff21b420ed16a625e602ad6f"
+  },
+  "predeclared": {
+    "seed": 2026112502,
+    "n_boot": 10000,
+    "alpha": 0.05,
+    "tie_tol": 1e-09,
+    "proposed": [
+      "NamedQuota_PersTax_NonNegTau",
+      "NamedQuota_Plus_AdminBan"
+    ],
+    "tost_comparators": [
+      "B6b2_Reactive_SAA_S1",
+      "B6b1_Proactive_SAA"
+    ],
+    "tost_margin_abs_ncu": 1.0,
+    "tost_margin_rel_of_comparator_mean": 0.02,
+    "set5_networks": {
+      "Set5_net_1_8_9_23": [
+        1,
+        8,
+        9,
+        23
+      ],
+      "Set5_net_2_12_13_27": [
+        2,
+        12,
+        13,
+        27
+      ],
+      "Set5_net_3_16_17_31": [
+        3,
+        16,
+        17,
+        31
+      ],
+      "Set5_net_7": [
+        7
+      ],
+      "Set5_net_35_36_39": [
+        35,
+        36,
+        39
+      ]
+    }
+  },
+  "family_sizes": {
+    "r1_superiority_rows": 918,
+    "r1_v13_comparator_set_rows": 380,
+    "r2_tost_rows": 256,
+    "r2_holm_family_per_level_margin": 64
+  },
+  "skipped_comparisons_no_data": [
+    "Tight|0|Set1_14|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Tight|0|Set1_14|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Tight|0|Set5_16|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Tight|0|Set5_16|NamedQuota_PersTax_NonNegTau|1D_Tau_Unique",
+    "Tight|0|Set5_16|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Tight|0|Set5_16|NamedQuota_Plus_AdminBan|1D_Tau_Unique",
+    "Tight|0|All_30|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Tight|0|All_30|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Tight|1/4|Set1_14|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Tight|1/4|Set1_14|NamedQuota_PersTax_NonNegTau|Lognormal_2D_Unique",
+    "Tight|1/4|Set1_14|NamedQuota_PersTax_NonNegTau|Lognormal_NamedQuota_NonNegTau",
+    "Tight|1/4|Set1_14|NamedQuota_PersTax_NonNegTau|Lognormal_B6a",
+    "Tight|1/4|Set1_14|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Tight|1/4|Set1_14|NamedQuota_Plus_AdminBan|Lognormal_2D_Unique",
+    "Tight|1/4|Set1_14|NamedQuota_Plus_AdminBan|Lognormal_NamedQuota_NonNegTau",
+    "Tight|1/4|Set1_14|NamedQuota_Plus_AdminBan|Lognormal_B6a",
+    "Tight|1/4|Set5_16|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Tight|1/4|Set5_16|NamedQuota_PersTax_NonNegTau|1D_Tau_Unique",
+    "Tight|1/4|Set5_16|NamedQuota_PersTax_NonNegTau|Lognormal_2D_Unique",
+    "Tight|1/4|Set5_16|NamedQuota_PersTax_NonNegTau|Lognormal_NamedQuota_NonNegTau",
+    "Tight|1/4|Set5_16|NamedQuota_PersTax_NonNegTau|Lognormal_B6a",
+    "Tight|1/4|Set5_16|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Tight|1/4|Set5_16|NamedQuota_Plus_AdminBan|1D_Tau_Unique",
+    "Tight|1/4|Set5_16|NamedQuota_Plus_AdminBan|Lognormal_2D_Unique",
+    "Tight|1/4|Set5_16|NamedQuota_Plus_AdminBan|Lognormal_NamedQuota_NonNegTau",
+    "Tight|1/4|Set5_16|NamedQuota_Plus_AdminBan|Lognormal_B6a",
+    "Tight|1/4|All_30|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Tight|1/4|All_30|NamedQuota_PersTax_NonNegTau|Lognormal_2D_Unique",
+    "Tight|1/4|All_30|NamedQuota_PersTax_NonNegTau|Lognormal_NamedQuota_NonNegTau",
+    "Tight|1/4|All_30|NamedQuota_PersTax_NonNegTau|Lognormal_B6a",
+    "Tight|1/4|All_30|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Tight|1/4|All_30|NamedQuota_Plus_AdminBan|Lognormal_2D_Unique",
+    "Tight|1/4|All_30|NamedQuota_Plus_AdminBan|Lognormal_NamedQuota_NonNegTau",
+    "Tight|1/4|All_30|NamedQuota_Plus_AdminBan|Lognormal_B6a",
+    "Calibrated|0|Set1_14|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Calibrated|0|Set1_14|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Calibrated|0|Set5_16|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Calibrated|0|Set5_16|NamedQuota_PersTax_NonNegTau|1D_Tau_Unique",
+    "Calibrated|0|Set5_16|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Calibrated|0|Set5_16|NamedQuota_Plus_AdminBan|1D_Tau_Unique",
+    "Calibrated|0|All_30|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Calibrated|0|All_30|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Calibrated|1/4|Set1_14|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Calibrated|1/4|Set1_14|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Calibrated|1/4|Set5_16|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Calibrated|1/4|Set5_16|NamedQuota_PersTax_NonNegTau|1D_Tau_Unique",
+    "Calibrated|1/4|Set5_16|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "Calibrated|1/4|Set5_16|NamedQuota_Plus_AdminBan|1D_Tau_Unique",
+    "Calibrated|1/4|All_30|NamedQuota_PersTax_NonNegTau|AdminBan_Unique",
+    "Calibrated|1/4|All_30|NamedQuota_Plus_AdminBan|AdminBan_Unique",
+    "TrackA_Held|0|TrackA_2H_ALL|NamedQuota_PersTax_NonNegTau|1D_Tau_Unique",
+    "TrackA_Held|0|TrackA_2H_ALL|NamedQuota_Plus_AdminBan|1D_Tau_Unique",
+    "TrackA_Held|1/4|TrackA_2H_ALL|NamedQuota_PersTax_NonNegTau|1D_Tau_Unique",
+    "TrackA_Held|1/4|TrackA_2H_ALL|NamedQuota_Plus_AdminBan|1D_Tau_Unique",
+    "TrackA_Realized|0|TrackA_2H_ALL|NamedQuota_PersTax_NonNegTau|1D_Tau_Unique",
+    "TrackA_Realized|0|TrackA_2H_ALL|NamedQuota_Plus_AdminBan|1D_Tau_Unique",
+    "TrackA_Realized|1/4|TrackA_2H_ALL|NamedQuota_PersTax_NonNegTau|1D_Tau_Unique",
+    "TrackA_Realized|1/4|TrackA_2H_ALL|NamedQuota_Plus_AdminBan|1D_Tau_Unique"
+  ],
+  "sanity": {
+    "set5_tight_lam0_nqpt_vs_b6a": {
+      "n_projects": 16,
+      "proj_p": 0.00762939453125,
+      "n_clusters": 5,
+      "cluster_p": 0.125,
+      "cluster_wtl": "4/0/1",
+      "worst_cluster": "Set5_net_1_8_9_23",
+      "worst_cluster_mean_delta": 0.76359,
+      "passed": true
+    },
+    "set5_tight_lam0_nqpt_vs_adminban_pess": {
+      "proj_p": 3.0517578125e-05,
+      "cluster_p": 0.0625,
+      "passed": true
+    }
+  },
+  "reproduction_vs_v13_wilcoxon_tables": {
+    "rows_checked": 304,
+    "rows_mismatched": 0,
+    "mismatch_examples": []
+  },
+  "reml_self_test": {
+    "passed": true,
+    "anova_sigma_e2": 1.6666666666666665,
+    "anova_sigma_u2": 12.081018518518517,
+    "anova_se_mu": 1.777397962899282,
+    "reml_sigma_e2": 1.6666666537109813,
+    "reml_sigma_u2": 12.081018784781794,
+    "reml_se_mu": 1.7773979813212057
+  },
+  "limitations": [
+    "Holdout Set1_15..28 has no per-instance CSV in v1_3/tables: cluster level = project level (singleton clusters), bootstrap / MixedLM / TOST not computable for Holdout.",
+    "Set5 cluster map is taken from review X-S1 (pred-hash); this tool does not re-hash MSLIB.",
+    "Track A has 3 clusters (DM 9, MULE 6, XD 1): min exact two-sided Wilcoxon p = 0.25.",
+    "Holm is valid under arbitrary dependence; Tight/Calibrated and lambda strata reuse the same projects.",
+    "TOST margins were fixed in the task brief after v1.3 results were public; they are pre-declared for v1.4 only, not pre-registered before v1.3."
+  ]
+}

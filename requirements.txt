@@ -1,0 +1,11 @@
+# Core scientific & solver dependencies (tested on Python 3.14)
+numpy>=2.0.0        # tested: 2.4.4
+scipy>=1.14.0       # tested: 1.17.1
+shapely>=2.0.0      # tested: 2.1.2
+
+# Test suite
+pytest>=8.0.0       # tested: 9.0.3
+
+# Optional (for figure plotting / statsmodels REML cross-check)
+# matplotlib>=3.9.0
+# statsmodels>=0.14.0

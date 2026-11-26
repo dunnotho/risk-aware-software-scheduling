@@ -1,0 +1,183 @@
+{
+  "by_k_teams": {
+    "2": 0,
+    "3": 0,
+    "4": 16
+  },
+  "n_sprints_2h_oos": 16,
+  "per_project_sprints": {
+    "DM": 9,
+    "XD": 1,
+    "MULE": 6
+  },
+  "obs_x_distribution": {
+    "0": 15,
+    "1": 1
+  },
+  "obs_x_pct_x0": 93.75,
+  "obs_x_pct_x1": 6.25,
+  "obs_x_flips_if_all_planned_scored": 1,
+  "obs_x_all_planned_details": [
+    {
+      "project_id": "TAWOS__DM__S3034__K4",
+      "sprint_id": 3034,
+      "n_planned_all_t0": 12,
+      "n_ws_positive": 11,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 1,
+      "flipped": true
+    },
+    {
+      "project_id": "TAWOS__DM__S3012__K4",
+      "sprint_id": 3012,
+      "n_planned_all_t0": 18,
+      "n_ws_positive": 15,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__DM__S2915__K4",
+      "sprint_id": 2915,
+      "n_planned_all_t0": 18,
+      "n_ws_positive": 15,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__DM__S2911__K4",
+      "sprint_id": 2911,
+      "n_planned_all_t0": 16,
+      "n_ws_positive": 15,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__DM__S3040__K4",
+      "sprint_id": 3040,
+      "n_planned_all_t0": 15,
+      "n_ws_positive": 10,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__DM__S3056__K4",
+      "sprint_id": 3056,
+      "n_planned_all_t0": 13,
+      "n_ws_positive": 10,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__DM__S2950__K4",
+      "sprint_id": 2950,
+      "n_planned_all_t0": 17,
+      "n_ws_positive": 14,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__DM__S2947__K4",
+      "sprint_id": 2947,
+      "n_planned_all_t0": 15,
+      "n_ws_positive": 11,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__DM__S3133__K4",
+      "sprint_id": 3133,
+      "n_planned_all_t0": 19,
+      "n_ws_positive": 8,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__XD__S28__K4",
+      "sprint_id": 28,
+      "n_planned_all_t0": 18,
+      "n_ws_positive": 18,
+      "obs_x_ws_pos": 1,
+      "obs_x_all_planned": 1,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__MULE__S4268__K4",
+      "sprint_id": 4268,
+      "n_planned_all_t0": 21,
+      "n_ws_positive": 21,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__MULE__S4352__K4",
+      "sprint_id": 4352,
+      "n_planned_all_t0": 13,
+      "n_ws_positive": 12,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__MULE__S4318__K4",
+      "sprint_id": 4318,
+      "n_planned_all_t0": 12,
+      "n_ws_positive": 12,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__MULE__S4265__K4",
+      "sprint_id": 4265,
+      "n_planned_all_t0": 14,
+      "n_ws_positive": 13,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__MULE__S4349__K4",
+      "sprint_id": 4349,
+      "n_planned_all_t0": 9,
+      "n_ws_positive": 8,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    },
+    {
+      "project_id": "TAWOS__MULE__S4338__K4",
+      "sprint_id": 4338,
+      "n_planned_all_t0": 8,
+      "n_ws_positive": 8,
+      "obs_x_ws_pos": 0,
+      "obs_x_all_planned": 0,
+      "flipped": false
+    }
+  ],
+  "fs_gt0_sprints": 1,
+  "fs_eq0_sprints": 15,
+  "total_clean_prestart_fs_edges": 1,
+  "first_half_overlap_sprints": 0,
+  "unassigned_comp_m1_tasks": 0,
+  "post_start_assignee_fallback_tasks": 0,
+  "total_unique_dev_team_pairs": 106,
+  "cold_start_unique_pairs": 10,
+  "cold_start_unique_pairs_pct": 9.43,
+  "total_task_assignments": 158,
+  "cold_start_task_assignments": 12,
+  "cold_start_task_assignments_pct": 7.59,
+  "pre_selection_drop_counts": {
+    "drop_zero_clipped_ws": 300,
+    "drop_unknown_prestart_assignee": 163,
+    "drop_unassigned_comp_m1": 573
+  }
+}

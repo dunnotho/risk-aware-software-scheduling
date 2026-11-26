@@ -1,0 +1,450 @@
+{
+  "track_b_mslib": {
+    "runner": "tools/run_track_b_mslib.py",
+    "sample_project_id": "MSLIB_Set1_01",
+    "team_count": 3,
+    "by_charter": {
+      "C1_Centralized_Mandate": {
+        "governed_charter": "C1_Centralized_Mandate",
+        "team_count": 3,
+        "solver_groups_enabled": {
+          "run_centralized": true,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": true
+        },
+        "solver_calls_executed": {
+          "centralized": 3,
+          "b6b2": 2
+        },
+        "solver_calls_skipped": {
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3
+        },
+        "returned_mechanisms": [
+          "B0_Det_MSRCPSP",
+          "B6a_CCPM_RSEM",
+          "B6b1_Proactive_SAA",
+          "B6b2_Reactive_2Stage",
+          "B6b2_Reactive_SAA_S1"
+        ]
+      },
+      "C2_Autonomous_Pricing_NoFocal": {
+        "governed_charter": "C2_Autonomous_Pricing_NoFocal",
+        "team_count": 3,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3
+        },
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "named_quota": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": [
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "Untolled_Stack_Pess"
+        ]
+      },
+      "C3_Autonomous_NamedQuota_PersTax": {
+        "governed_charter": "C3_Autonomous_NamedQuota_PersTax",
+        "team_count": 3,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3
+        },
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": [
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "NamedModeCap",
+          "NamedQuota_Only",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedQuota_Plus_AdminBan",
+          "Untolled_Stack_Pess"
+        ]
+      },
+      "C3b_Autonomous_NamedQuota_WBB": {
+        "governed_charter": "C3b_Autonomous_NamedQuota_WBB",
+        "team_count": 3,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3
+        },
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": [
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "NamedModeCap",
+          "NamedQuota_Only",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_NonNegTau_WBB_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedQuota_Plus_AdminBan",
+          "Untolled_Stack_Pess"
+        ]
+      },
+      "C3m_Autonomous_NamedQuota_MonotoneFocal": {
+        "governed_charter": "C3m_Autonomous_NamedQuota_MonotoneFocal",
+        "team_count": 3,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3
+        },
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": [
+          "1D_Tau_Opt",
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Opt",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "AdminBan_Opt",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "Focal_AdminBan_Opt",
+          "Focal_FirstBest",
+          "Focal_Untolled_Stack_Opt",
+          "NamedModeCap",
+          "NamedQuota_Only",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedQuota_Plus_AdminBan",
+          "Stackelberg_MinEps_Opt",
+          "Untolled_Stack_Opt",
+          "Untolled_Stack_Pess"
+        ]
+      },
+      "C4_WeakEvidence_Conditional": {
+        "governed_charter": "C4_WeakEvidence_Conditional",
+        "team_count": 3,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {},
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": []
+      },
+      "C5_ConflictingEvidence_Abstain": {
+        "governed_charter": "C5_ConflictingEvidence_Abstain",
+        "team_count": 3,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {},
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": []
+      }
+    }
+  },
+  "track_a_tawos": {
+    "runner": "tools/run_track_a_tawos.py",
+    "sample_project_id": "TAWOS__DM__S3034__K4",
+    "team_count": 4,
+    "by_charter": {
+      "C1_Centralized_Mandate": {
+        "governed_charter": "C1_Centralized_Mandate",
+        "team_count": 4,
+        "solver_groups_enabled": {
+          "run_centralized": true,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": true
+        },
+        "solver_calls_executed": {
+          "centralized": 3,
+          "b6b2": 2
+        },
+        "solver_calls_skipped": {
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3
+        },
+        "returned_mechanisms": [
+          "B0_Det_MSRCPSP",
+          "B6a_CCPM_RSEM",
+          "B6b1_Proactive_SAA",
+          "B6b2_Reactive_2Stage",
+          "B6b2_Reactive_SAA_S1"
+        ]
+      },
+      "C2_Autonomous_Pricing_NoFocal": {
+        "governed_charter": "C2_Autonomous_Pricing_NoFocal",
+        "team_count": 4,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3
+        },
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "named_quota": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": [
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "Untolled_Stack_Pess"
+        ]
+      },
+      "C3_Autonomous_NamedQuota_PersTax": {
+        "governed_charter": "C3_Autonomous_NamedQuota_PersTax",
+        "team_count": 4,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3
+        },
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": [
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "NamedModeCap",
+          "NamedQuota_Only",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedQuota_Plus_AdminBan",
+          "Untolled_Stack_Pess"
+        ]
+      },
+      "C3b_Autonomous_NamedQuota_WBB": {
+        "governed_charter": "C3b_Autonomous_NamedQuota_WBB",
+        "team_count": 4,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3
+        },
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": [
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "NamedModeCap",
+          "NamedQuota_Only",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_NonNegTau_WBB_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedQuota_Plus_AdminBan",
+          "Untolled_Stack_Pess"
+        ]
+      },
+      "C3m_Autonomous_NamedQuota_MonotoneFocal": {
+        "governed_charter": "C3m_Autonomous_NamedQuota_MonotoneFocal",
+        "team_count": 4,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": true,
+          "run_pricing_1d_2d": true,
+          "run_named_quota": true,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3
+        },
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": [
+          "1D_Tau_Opt",
+          "1D_Tau_Pess",
+          "1D_Tau_Unique",
+          "2D_TauSigma_Opt",
+          "2D_TauSigma_Pess",
+          "2D_TauSigma_Unique",
+          "2D_TauSigma_Unique_IR",
+          "AdminBan_Opt",
+          "AdminBan_Pess",
+          "AdminBan_Unique",
+          "Focal_AdminBan_Opt",
+          "Focal_FirstBest",
+          "Focal_Untolled_Stack_Opt",
+          "NamedModeCap",
+          "NamedQuota_Only",
+          "NamedQuota_PersTax_NonNegTau",
+          "NamedQuota_PersTax_NonNegTau_IR",
+          "NamedQuota_PersTax_Unconstrained",
+          "NamedQuota_PersTax_Unconstrained_IR",
+          "NamedQuota_Plus_AdminBan",
+          "Stackelberg_MinEps_Opt",
+          "Untolled_Stack_Opt",
+          "Untolled_Stack_Pess"
+        ]
+      },
+      "C4_WeakEvidence_Conditional": {
+        "governed_charter": "C4_WeakEvidence_Conditional",
+        "team_count": 4,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {},
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": []
+      },
+      "C5_ConflictingEvidence_Abstain": {
+        "governed_charter": "C5_ConflictingEvidence_Abstain",
+        "team_count": 4,
+        "solver_groups_enabled": {
+          "run_centralized": false,
+          "run_gne_baselines": false,
+          "run_pricing_1d_2d": false,
+          "run_named_quota": false,
+          "run_b6b2": false
+        },
+        "solver_calls_executed": {},
+        "solver_calls_skipped": {
+          "centralized": 3,
+          "gne_baselines": 3,
+          "pricing_1d_2d": 3,
+          "named_quota": 3,
+          "b6b2": 2
+        },
+        "returned_mechanisms": []
+      }
+    }
+  }
+}

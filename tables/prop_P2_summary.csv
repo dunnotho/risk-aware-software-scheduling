@@ -1,0 +1,9 @@
+regime,lambda,stratum,n_state_u,pct_no_pure_gne,pct_multi_gne,mean_n_gne,mean_pct_cap_exhaust,mean_monotone_share,mean_pess_minus_opt
+tight,0,Set1_14,84,0.0,96.43,5.845,100.0,0.9549,28.6251
+tight,0,Set5_16,96,0.0,100.0,5.927,100.0,1.0,21.3499
+tight,1/4,Set1_14,84,0.0,96.43,5.94,100.0,0.972,39.2907
+tight,1/4,Set5_16,96,0.0,100.0,5.948,100.0,1.0,32.2173
+calibrated,0,Set1_14,84,8.33,73.81,3.69,88.31,0.7857,16.0218
+calibrated,0,Set5_16,96,0.0,98.96,5.177,96.7,0.9495,12.4285
+calibrated,1/4,Set1_14,84,7.14,84.52,4.417,97.44,0.8412,26.3869
+calibrated,1/4,Set5_16,96,0.0,100.0,5.74,100.0,0.9862,23.125

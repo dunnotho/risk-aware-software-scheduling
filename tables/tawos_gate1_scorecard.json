@@ -1,0 +1,188 @@
+{
+  "option_a_primary": {
+    "arm_mode": "option_a",
+    "n_features": 7,
+    "gate1_pass": true,
+    "passed_projects": 4,
+    "total_projects": 5,
+    "passed_project_keys": [
+      "DM",
+      "STL",
+      "MESOS",
+      "MULE"
+    ],
+    "failed_project_keys": [
+      "XD"
+    ],
+    "gate1_min_threshold": 4,
+    "prior_z_train_only": [
+      "1/2",
+      "1/2"
+    ],
+    "train_monotonic_g0": true,
+    "train_monotonic_g1": true,
+    "heldout_monotonic_g0": true,
+    "heldout_monotonic_g1": true,
+    "by_project": {
+      "DM": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      },
+      "STL": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      },
+      "XD": {
+        "beats_both_brier": false,
+        "beats_both_logloss": false,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": false
+      },
+      "MESOS": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      },
+      "MULE": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      }
+    }
+  },
+  "option_a_nocarry_6feat": {
+    "arm_mode": "option_a",
+    "n_features": 6,
+    "gate1_pass": true,
+    "passed_projects": 4,
+    "total_projects": 5,
+    "passed_project_keys": [
+      "DM",
+      "STL",
+      "MESOS",
+      "MULE"
+    ],
+    "failed_project_keys": [
+      "XD"
+    ],
+    "gate1_min_threshold": 4,
+    "prior_z_train_only": [
+      "1/2",
+      "1/2"
+    ],
+    "train_monotonic_g0": true,
+    "train_monotonic_g1": true,
+    "heldout_monotonic_g0": true,
+    "heldout_monotonic_g1": true,
+    "by_project": {
+      "DM": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      },
+      "STL": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      },
+      "XD": {
+        "beats_both_brier": false,
+        "beats_both_logloss": false,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": false
+      },
+      "MESOS": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      },
+      "MULE": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      }
+    }
+  },
+  "option_b_nopostsp_only": {
+    "arm_mode": "option_b",
+    "n_features": 7,
+    "gate1_pass": false,
+    "passed_projects": 3,
+    "total_projects": 5,
+    "passed_project_keys": [
+      "DM",
+      "STL",
+      "MULE"
+    ],
+    "failed_project_keys": [
+      "XD",
+      "MESOS"
+    ],
+    "gate1_min_threshold": 4,
+    "prior_z_train_only": [
+      "1/2",
+      "1/2"
+    ],
+    "train_monotonic_g0": true,
+    "train_monotonic_g1": true,
+    "heldout_monotonic_g0": true,
+    "heldout_monotonic_g1": true,
+    "by_project": {
+      "DM": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      },
+      "STL": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      },
+      "XD": {
+        "beats_both_brier": false,
+        "beats_both_logloss": false,
+        "resolution_pos": true,
+        "sign_ok": false,
+        "pass": false
+      },
+      "MESOS": {
+        "beats_both_brier": false,
+        "beats_both_logloss": false,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": false
+      },
+      "MULE": {
+        "beats_both_brier": true,
+        "beats_both_logloss": true,
+        "resolution_pos": true,
+        "sign_ok": true,
+        "pass": true
+      }
+    }
+  }
+}

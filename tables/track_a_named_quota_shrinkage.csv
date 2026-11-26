@@ -1,0 +1,2 @@
+cohort,team_count,n_states,mean_contract_profs,median_contract_profs,mean_feas_u,mean_shrink_ratio_pct,pct_pure_singleton_contract_eq1,pct_ge1_singleton_team,pct_ge2_singleton_teams,mean_singleton_teams,pct_action_has_beta_gt0,median_max_tau,p95_max_tau,median_max_sig,p95_max_sig,median_max_abs_transfer,p95_max_abs_transfer
+TrackA_2H_ALL,4,96,40.38,27.0,225.83,16.69,0.0,96.88,45.83,1.427,28.12,13.3715,44.9967,0.0,0.0,0.0,0.0

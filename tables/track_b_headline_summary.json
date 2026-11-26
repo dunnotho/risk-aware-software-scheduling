@@ -1,0 +1,386 @@
+{
+  "track_b_tight": {
+    "wall_s": 511.67,
+    "n_projects": 30,
+    "n_set1": 14,
+    "n_set5_software": 16,
+    "n_set5_det_eq_cp": 8,
+    "n_set5_det_gt_cp": 8,
+    "n_set5_construction_excluded": 3,
+    "set1_fb_impl_2d_pct": 89.29,
+    "2d_unique_symlp_oos_regret_reduction_pct": 45.5,
+    "gate2_original_thresholds": {
+      "set1_fb_impl_min_pct": 95.0,
+      "2d_unique_oos_regret_red_min_pct": 90.0,
+      "wilcoxon_alpha": 0.01
+    },
+    "gate2_2d_unique_regret_threshold_met": false,
+    "leader_ir_in_sample_audit": {
+      "total_ir_states": 540,
+      "leader_ir_violated_states": 398,
+      "leader_ir_violated_pct": 73.7,
+      "reason_counts": {
+        "0__2D_TauSigma_Unique_IR__negative_system_surplus_ir_impossible": 7,
+        "0__2D_TauSigma_Unique_IR__pareto_sys_surplus_rebate_certified": 1,
+        "0__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 20,
+        "0__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 14,
+        "0__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 48,
+        "0__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 32,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 2,
+        "0__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 56,
+        "0__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 25,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 4,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 1,
+        "0__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 60,
+        "1/4__2D_TauSigma_Unique_IR__negative_system_surplus_ir_impossible": 4,
+        "1/4__2D_TauSigma_Unique_IR__pareto_sys_surplus_rebate_certified": 1,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 21,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 11,
+        "1/4__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 53,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 15,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__pareto_sys_surplus_rebate_certified": 1,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 3,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 71,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 13,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 1,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 2,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 74
+      },
+      "weak_bb_summary": {
+        "total_ir_states": 180,
+        "pareto_ir_certified_states": 180,
+        "pareto_ir_certified_pct": 100.0,
+        "leader_ir_violated_states": 0,
+        "leader_ir_violated_pct": 0.0,
+        "reason_counts": {
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 32,
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 58,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 15,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 75
+        }
+      }
+    },
+    "named_quota_empty_eoos_dissection": [],
+    "named_quota_neg_tau_subsidy_states_in_unconstrained": 53,
+    "clarke_pivot_l1_divergence_lam0_mean": 4.3523,
+    "clarke_pivot_l1_divergence_lam1_4_mean": 4.9371
+  },
+  "track_b_calibrated": {
+    "wall_s": 288.21,
+    "slack_ratio": "3/2",
+    "fee_mode": "20pct_b0_train_strictly_leak_free",
+    "mean_fee_ncu_all30": 15.017,
+    "mean_fee_ncu_set1": 14.821,
+    "mean_fee_ncu_set5": 15.188,
+    "mean_B0_miss_rate_set1": 0.7951,
+    "mean_B0_miss_rate_set5": 0.8118,
+    "leader_ir_in_sample_audit": {
+      "total_ir_states": 540,
+      "leader_ir_violated_states": 441,
+      "leader_ir_violated_pct": 81.67,
+      "reason_counts": {
+        "0__2D_TauSigma_Unique_IR__negative_system_surplus_ir_impossible": 4,
+        "0__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 25,
+        "0__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 10,
+        "0__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 51,
+        "0__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 23,
+        "0__NamedQuota_PersTax_NonNegTau_IR__pareto_sys_surplus_rebate_certified": 1,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_pareto_ir_certified": 3,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 6,
+        "0__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 57,
+        "0__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 23,
+        "0__NamedQuota_PersTax_Unconstrained_IR__pareto_sys_surplus_rebate_certified": 1,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 3,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 9,
+        "0__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 54,
+        "1/4__2D_TauSigma_Unique_IR__already_strictly_ir": 1,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 6,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 21,
+        "1/4__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 62,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 4,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__team_bb_pareto_ir_certified": 1,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 6,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 79,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 4,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 2,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 8,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 76
+      },
+      "weak_bb_summary": {
+        "total_ir_states": 180,
+        "pareto_ir_certified_states": 180,
+        "pareto_ir_certified_pct": 100.0,
+        "leader_ir_violated_states": 0,
+        "leader_ir_violated_pct": 0.0,
+        "reason_counts": {
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 23,
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 67,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 4,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 86
+        }
+      }
+    },
+    "named_quota_empty_eoos_dissection": [
+      {
+        "cohort": "Calibrated_All_30",
+        "project": "MSLIB_Set1_03",
+        "subset": "Set1_Synthetic",
+        "lambda": "1/4",
+        "x": 1,
+        "u": 1,
+        "a_star": [
+          4,
+          2,
+          1
+        ],
+        "q_caps": [
+          2,
+          1,
+          1
+        ],
+        "contract_profs": 45,
+        "tau_vec": [
+          0.0,
+          0.0,
+          24.1501
+        ],
+        "sigma_vec": [
+          0.5689,
+          0.0,
+          0.0
+        ],
+        "a_pess_mineps": [
+          4,
+          2,
+          1
+        ],
+        "a_worst_fb": [
+          0,
+          0,
+          0
+        ],
+        "min_eps_oos": 0.04041,
+        "J_astar": 26.4964,
+        "J_mineps_pess": 26.4964,
+        "J_worst_fb": 135.3552,
+        "delta_worst_minus_mineps": 108.8588
+      }
+    ]
+  },
+  "track_b_combined_leader_ir_audit": {
+    "total_ir_states": 1080,
+    "leader_ir_violated_states": 839,
+    "leader_ir_violated_pct": 77.69,
+    "wbb_total_ir_states": 360,
+    "wbb_pareto_ir_certified_states": 360,
+    "wbb_pareto_ir_certified_pct": 100.0
+  },
+  "holdout_set1_15_28": {
+    "wall_s": 232.79,
+    "n_projects": 14,
+    "tight_fee_ncu": 46.0,
+    "calibrated_mean_fee_ncu": 16.982,
+    "leader_ir_in_sample_tight": {
+      "total_ir_states": 252,
+      "leader_ir_violated_states": 225,
+      "leader_ir_violated_pct": 89.29,
+      "reason_counts": {
+        "0__2D_TauSigma_Unique_IR__negative_system_surplus_ir_impossible": 3,
+        "0__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 3,
+        "0__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 8,
+        "0__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 28,
+        "0__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 4,
+        "0__NamedQuota_PersTax_NonNegTau_IR__pareto_sys_surplus_rebate_certified": 1,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_pareto_ir_certified": 3,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 3,
+        "0__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 31,
+        "0__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 2,
+        "0__NamedQuota_PersTax_Unconstrained_IR__pareto_sys_surplus_rebate_certified": 1,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 5,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 2,
+        "0__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 32,
+        "1/4__2D_TauSigma_Unique_IR__negative_system_surplus_ir_impossible": 2,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 2,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 10,
+        "1/4__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 28,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 1,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__team_bb_pareto_ir_certified": 2,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 1,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 38,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 1,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 2,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 1,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 38
+      },
+      "weak_bb_summary": {
+        "total_ir_states": 84,
+        "pareto_ir_certified_states": 84,
+        "pareto_ir_certified_pct": 100.0,
+        "leader_ir_violated_states": 0,
+        "leader_ir_violated_pct": 0.0,
+        "reason_counts": {
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 4,
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 38,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 1,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 41
+        }
+      }
+    },
+    "leader_ir_in_sample_calibrated": {
+      "total_ir_states": 252,
+      "leader_ir_violated_states": 211,
+      "leader_ir_violated_pct": 83.73,
+      "reason_counts": {
+        "0__2D_TauSigma_Unique_IR__negative_system_surplus_ir_impossible": 2,
+        "0__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 6,
+        "0__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 4,
+        "0__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 30,
+        "0__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 8,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_pareto_ir_certified": 4,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 3,
+        "0__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 27,
+        "0__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 7,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 5,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 3,
+        "0__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 27,
+        "1/4__2D_TauSigma_Unique_IR__already_strictly_ir": 2,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 1,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 6,
+        "1/4__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 33,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 3,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 1,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 38,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 3,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 1,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 38
+      },
+      "weak_bb_summary": {
+        "total_ir_states": 84,
+        "pareto_ir_certified_states": 83,
+        "pareto_ir_certified_pct": 98.81,
+        "leader_ir_violated_states": 1,
+        "leader_ir_violated_pct": 1.19,
+        "reason_counts": {
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 8,
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 34,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 3,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_negative_individual_surplus_ir_impossible": 1,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 38
+        }
+      }
+    },
+    "named_quota_empty_eoos_dissection": []
+  },
+  "fresh_holdout_v14": {
+    "wall_s": 2930.57,
+    "n_instances": 150,
+    "build_failures_replaced": [],
+    "calibrated_mean_fee_ncu": 16.65,
+    "leader_ir_in_sample_tight": {
+      "total_ir_states": 2700,
+      "leader_ir_violated_states": 2146,
+      "leader_ir_violated_pct": 79.48,
+      "reason_counts": {
+        "0__2D_TauSigma_Unique_IR__negative_system_surplus_ir_impossible": 56,
+        "0__2D_TauSigma_Unique_IR__pareto_sys_surplus_rebate_certified": 2,
+        "0__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 85,
+        "0__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 76,
+        "0__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 231,
+        "0__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 118,
+        "0__NamedQuota_PersTax_NonNegTau_IR__negative_system_surplus_ir_impossible": 4,
+        "0__NamedQuota_PersTax_NonNegTau_IR__pareto_sys_surplus_rebate_certified": 3,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_pareto_ir_certified": 10,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 16,
+        "0__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 299,
+        "0__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 116,
+        "0__NamedQuota_PersTax_Unconstrained_IR__pareto_sys_surplus_rebate_certified": 3,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 16,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 17,
+        "0__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 298,
+        "1/4__2D_TauSigma_Unique_IR__negative_system_surplus_ir_impossible": 34,
+        "1/4__2D_TauSigma_Unique_IR__pareto_sys_surplus_rebate_certified": 1,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 45,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 65,
+        "1/4__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 305,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 52,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__negative_system_surplus_ir_impossible": 3,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__pareto_sys_surplus_rebate_certified": 1,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__team_bb_pareto_ir_certified": 3,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 22,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 369,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 50,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__pareto_sys_surplus_rebate_certified": 1,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 7,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 23,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 369
+      },
+      "weak_bb_summary": {
+        "total_ir_states": 900,
+        "pareto_ir_certified_states": 887,
+        "pareto_ir_certified_pct": 98.56,
+        "leader_ir_violated_states": 6,
+        "leader_ir_violated_pct": 0.67,
+        "reason_counts": {
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 118,
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_negative_individual_surplus_ir_impossible": 7,
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 325,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 52,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_negative_individual_surplus_ir_impossible": 6,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 392
+        }
+      }
+    },
+    "leader_ir_in_sample_calibrated": {
+      "total_ir_states": 2700,
+      "leader_ir_violated_states": 2149,
+      "leader_ir_violated_pct": 79.59,
+      "reason_counts": {
+        "0__2D_TauSigma_Unique_IR__negative_system_surplus_ir_impossible": 116,
+        "0__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 62,
+        "0__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 70,
+        "0__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 202,
+        "0__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 150,
+        "0__NamedQuota_PersTax_NonNegTau_IR__negative_system_surplus_ir_impossible": 3,
+        "0__NamedQuota_PersTax_NonNegTau_IR__pareto_sys_surplus_rebate_certified": 3,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_pareto_ir_certified": 17,
+        "0__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 16,
+        "0__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 261,
+        "0__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 143,
+        "0__NamedQuota_PersTax_Unconstrained_IR__pareto_sys_surplus_rebate_certified": 3,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 26,
+        "0__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 20,
+        "0__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 258,
+        "1/4__2D_TauSigma_Unique_IR__already_strictly_ir": 7,
+        "1/4__2D_TauSigma_Unique_IR__negative_system_surplus_ir_impossible": 26,
+        "1/4__2D_TauSigma_Unique_IR__pareto_sys_surplus_rebate_certified": 1,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_pareto_ir_certified": 25,
+        "1/4__2D_TauSigma_Unique_IR__team_bb_team_ir_only_leader_pays_expansion": 93,
+        "1/4__2D_TauSigma_Unique_IR__teams_ir_only_leader_pays_expansion": 298,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__already_strictly_ir": 43,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__pareto_sys_surplus_rebate_certified": 1,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__team_bb_pareto_ir_certified": 3,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__team_bb_team_ir_only_leader_pays_expansion": 21,
+        "1/4__NamedQuota_PersTax_NonNegTau_IR__teams_ir_only_leader_pays_expansion": 382,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__already_strictly_ir": 41,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__pareto_sys_surplus_rebate_certified": 1,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_pareto_ir_certified": 6,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__team_bb_team_ir_only_leader_pays_expansion": 27,
+        "1/4__NamedQuota_PersTax_Unconstrained_IR__teams_ir_only_leader_pays_expansion": 375
+      },
+      "weak_bb_summary": {
+        "total_ir_states": 900,
+        "pareto_ir_certified_states": 897,
+        "pareto_ir_certified_pct": 99.67,
+        "leader_ir_violated_states": 2,
+        "leader_ir_violated_pct": 0.22,
+        "reason_counts": {
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 150,
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_negative_individual_surplus_ir_impossible": 3,
+          "0__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 297,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_already_strictly_ir": 43,
+          "1/4__NamedQuota_PersTax_NonNegTau_WBB_IR__wbb_pareto_ir_certified": 407
+        }
+      }
+    }
+  }
+}

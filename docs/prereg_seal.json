@@ -1,0 +1,28 @@
+{
+  "sealed_utc": "2026-11-25T01:13:07.457060+00:00",
+  "note": "Integrity receipt only (AGENTS.md): hashes are a necessary condition, not scientific evidence.",
+  "files": {
+    "PREREGISTRATION_V14.md": "2c6814ac914e372a2aca3f1a25e9090c680a990caa5c9283f1a2d694fece89a0",
+    "data/fresh_holdout_spec.json": "b6d041492c7b5fb86f1c9609095a3e8d5f1cddba3dccdfce3b0f8b0007038572",
+    "config.json": "346507bf170aeed94ccd4e7913771369f55c4a44ac6053658b08d7beea71a1c8",
+    "src/__init__.py": "b533838ab64a22000e9f1196019d919427c4b0cf34daddd58f295376d902cdc3",
+    "src/baselines_external.py": "7f8df12d7cdca9185a65377914753bbdf6cd536dfd285d053ee370e551756fc7",
+    "src/common_v13.py": "f2355b1be438902bd8e453a5994aada8a139ccfb1e7fab5414f53689e5411ec5",
+    "src/eacgr_live_gate.py": "e2c9bc272512402d5e6502148a10326dac4bd00deb6fa16878b916ab208db5f1",
+    "src/evaluator_v13.py": "2999e607fff783f48877a7641d3f315cc67e0f429a01406802a0d50c054ea16c",
+    "src/mslib_clean_adapter.py": "5bb274c98a29dfdef618fe0d103002dba7413cc3aa57fc78a5b05297558bbf41",
+    "src/solver_2d_chebyshev.py": "af0c62f453cf5c4ea28ff5a69fbaa3be92b72efb7c205e8d64b9cff2ccfca45c",
+    "src/solver_named_quota.py": "01567bb5734c486a469883fa84b5bc34b59408b3d7667b84a219b2770b249b4f",
+    "src/tawos_tier1_pipeline.py": "f9ecc64f290863af640ace07779544582ae306bb491828faa3079b0fdae1df8b",
+    "tools/build_v13_report_and_handoff.py": "d8f1ad999d03a54ba8aa842d8db2303be182ca48a8bc879093388806f69bdc2c",
+    "tools/draw_fresh_holdout.py": "a68f604d5119d6e3f9732dc4cb681ac9ba706605c8a877f5c93ff4fa5756cabc",
+    "tools/job_queue.py": "47f7c3a980c2c3254312ab43a5c0518c53591b357ee09780577ee260ae110506",
+    "tools/reanalysis_v13_tables.py": "2087d21ae5cc1c2953dbd4c697b52f5f790b09a23334f8f0092ed9b9f9a79497",
+    "tools/run_sensitivity_pack.py": "edeeaf8fc426c41c4d3e0f3cfd0325bb8027b35332735e87b8e6962f8461e1e4",
+    "tools/run_track_a_tawos.py": "9f15aa4547ef895baf6d275fe9a52655bf4888610068ff14bfe5478d1a621e57",
+    "tools/run_track_b_mslib.py": "692e215b36d5b9c90f2982ca670835753b2ca6e96a55bc99ed4d2b6291523d81",
+    "tools/seal_manifest_v13.py": "b77a87444082c9f1bd7c9b4845324ee34a3551e655b5a60b371ee1fb92f74a97",
+    "tools/seal_prereg_v14.py": "ebc1ef03e036bac76dc301383f5ad94389dc8ac70f0e52c3ade0b3d7dd10cfc7",
+    "tools/sync_tawos_cache_v13.py": "2bb3b41c45cc9138d7ad2f4c658898571b0cd74709ae84c9375028c7a190bb79"
+  }
+}

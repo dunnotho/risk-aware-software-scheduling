@@ -1,0 +1,8 @@
+stratum,team_count,n_projects,charter,n_real_mechanisms_evaluated,n_Admissible,n_Conditional,n_Prohibited,n_Abstain,Best_Admissible_Mech,Best_Admissible_Mean_J_sys,Best_Prohibited_Mech,Best_Prohibited_Mean_J_sys,Stratum_Mean_Temptation_Gap_NCU,Per_Project_Mean_Temptation_Gap_NCU,Best_Admissible_astar_Mech,Best_Admissible_astar_Mean_J_sys,Best_Prohibited_astar_Mech,Best_Prohibited_astar_Mean_J_sys,Stratum_Mean_Gap_astar_NCU
+TrackA_2H_ALL,4,16,C1_Centralized_Mandate,31,5,0,26,0,B6b1_Proactive_SAA,68.13366,NamedModeCap,68.31584,-0.18218,-0.69432,B6b1_Proactive_SAA,68.13366,Focal_FirstBest,68.13366,0.0
+TrackA_2H_ALL,4,16,C2_Autonomous_Pricing_NoFocal,31,6,0,25,0,2D_TauSigma_Pess,89.42396,B6b1_Proactive_SAA,68.13366,21.2903,20.44794,2D_TauSigma_Pess,73.29387,B6b1_Proactive_SAA,68.13366,5.16021
+TrackA_2H_ALL,4,16,C3_Autonomous_NamedQuota_PersTax,31,13,0,18,0,NamedModeCap,68.31584,B6b1_Proactive_SAA,68.13366,0.18218,0.69432,NamedQuota_PersTax_Unconstrained,68.13366,B6b1_Proactive_SAA,68.13366,0.0
+TrackA_2H_ALL,4,16,C3b_Autonomous_NamedQuota_WBB,31,14,0,17,0,NamedModeCap,68.31584,B6b1_Proactive_SAA,68.13366,0.18218,0.69432,NamedQuota_PersTax_Unconstrained,68.13366,B6b1_Proactive_SAA,68.13366,0.0
+TrackA_2H_ALL,4,16,C3m_Autonomous_NamedQuota_MonotoneFocal,31,21,0,10,0,NamedModeCap,68.31584,B6b1_Proactive_SAA,68.13366,0.18218,0.69432,Focal_FirstBest,68.13366,B6b1_Proactive_SAA,68.13366,0.0
+TrackA_2H_ALL,4,16,C4_WeakEvidence_Conditional,31,0,0,9,22,—,,B6b1_Proactive_SAA,68.13366,,,—,,B6b1_Proactive_SAA,68.13366,
+TrackA_2H_ALL,4,16,C5_ConflictingEvidence_Abstain,31,0,0,0,31,—,,—,,,,—,,—,,

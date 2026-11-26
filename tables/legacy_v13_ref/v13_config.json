@@ -1,0 +1,146 @@
+{
+  "version": "v1.3.0",
+  "description": "Journal-grade audit-closed release v1.3 (closes all 9/9 findings from v1.2 Adversarial Audit: 4 SEVERE V12-S1..S4 + 5 MINOR V12-M1..M5; strict Zero-Mutation & Anti-Cherry-Picking parity with v1.2).",
+  "diff_vs_v1_2": {
+    "preserved_unchanged": [
+      "alpha=9/10, lambdas=['0','1/4'], default_workers=6",
+      "clean_5_modes (identical 5 injective modes)",
+      "cap_by_k, ncu_scale=100, late_rate_range=['2/5','3/5'], q_proj_base='1/2', q_proj_mode='leader_only', unit_mitigation_cost='6/5', evidence_fee_ncu='1/10', mc_draws=128, eval_banks=5, eval_draws_per_bank=64",
+      "track_a_tawos included_projects=['DM','STL','XD','MESOS','MULE'], excluded_projects=['MDL'], all rolling/hygiene parameters and seed=2026121001",
+      "track_b_mslib core 30 projects (Set1_1..14 + Set5_Software_16, excluding Set5_4,5,6), holdout Set1_15..28, scalability 6 projects K=2..5, and all seeds (mc_seed=2026122001, holdout_mc_seed=2026123001, eval_seeds=2026122101..05)",
+      "sensitivity_pack representative_set1_ids/set5_ids and parameter grids (Module 4 Goodhart expanded to all 30 core projects while preserving sensitivity_pack config keys unchanged)",
+      "meta_audit_gate_thresholds preserved strictly unmodified (gate1>=4/5, gate2 Set1 FB>=95%, 2D_Unique OOS regret red>=90%, wilcoxon_alpha=0.01)"
+    ],
+    "intentional_audit_fixes": [
+      "V12-S1 (SEVERE): Adds 2 mandatory pure-administrative baselines to real mechanism catalog & EACGR MECHANISM_SPECS (NamedQuota_Only with identical q_caps & tau=sigma=0; NamedQuota_Plus_AdminBan optimizing (u, q_caps) under beta=0 & tau=sigma=0), runs full Actual_EOOS Pess/Opt/WorstFeasFB + Wilcoxon across Track A, Track B Tight/Calibrated, and Holdout, exports action-space shrinkage & transfer-intensity diagnostics, and repositions C3 honestly as hybrid named-quota + personalized deterrence tax.",
+      "V12-S2 (SEVERE): Implements Weak Budget Balance cost-sharing variant NamedQuota_PersTax_NonNegTau_WBB_IR (sum_i s_i + s_L == 0) strictly separated from Strict BB (sum_i t_i == 0) in contract, IR tables, and EACGR (new weak_budget_balance_cost_sharing_authority & C3b_Autonomous_NamedQuota_WBB charter); reports parallel in-sample & OOS Strict BB vs Weak BB Pareto-IR, TeamHarm Raw/Reb, LeaderHarm Reb, and OOS IR Backfire diagnostics across all 4 datasets.",
+      "V12-S3 (SEVERE): Expands Goodhart Information-Pure NetVOI (eta in {0, 0.15, 0.30, 0.50}) to ALL 30 core Track B projects (All_30, Set1_14, Set5_16) across all 4 (Tight/Calibrated x lam=0,1/4) regimes; adds OptionB_Information_Pure_NetVOI (eta=0 vs 0.50) to Module 7 bridge sensitivity; scopes RQ3 honestly (robust at lam=0 & Tight/Option B, degrades/negative on Calibrated lam=1/4 Set5_16 due to x=0 OOS shift; Track A n=16 framed as small-sample external validation case study).",
+      "V12-S4 (SEVERE): Publishes WorstFeasFB column across ALL primary tables (Track A Table 4, Track B Tight Table 6, Track B Calibrated Table 9A, all 4 OOS Uniqueness Tables 10A-10D, and Holdout Table 13) with full programmatic dissection of NamedQuota's 1/60 empty branch on MSLIB_Set1_03 (Calibrated lam=1/4, x=1).",
+      "V12-M1 (MINOR): Removes round(p, 6) zero-truncation in src/common_v13.py paired_comparison_stats; preserves full float p-values in CSV and exact scientific formatting (1.86e-09, 7.45e-09; zero '0.00e+00' strings).",
+      "V12-M2 (MINOR): Adds early-return --governed-charter guards in run_track_b_mslib.py (track_b_calibrated & holdout_set1_15_28) and --governed-out-dir Zero-Mutation CLI flag in both runners; fixes evaluator_v13.py so fast_lam0=True exports complete ir_oos matching fast_lam0=False 100%; adds automated regression tests.",
+      "V12-M3 (MINOR): Reports complete balanced strata comparison of NamedQuota vs B6b2_Reactive_SAA_S1 in Section 7 including Calibrated Set5_16 lam=1/4 and Tight Set1_14 lam=1/4.",
+      "V12-M4 (MINOR): Skips writing 0-byte track_a_counterfactual_grid_3x3.csv when empty (K=4 Track A) and asserts 0 zero-byte files in PACK_MANIFEST_V13.json.",
+      "V12-M5 (MINOR): Updates all module docstrings cleanly to v1.3, validates 0 malformed GFM tables across all .md artifacts, and ensures all HANDOFF_FOR_AUDITOR_V13.md commands are strictly Zero-Mutation safe."
+    ]
+  },
+  "alpha": "9/10",
+  "lambdas": ["0", "1/4"],
+  "default_workers": 6,
+  "eacgr_vendor_relpath": "redo/baseline/vendor/eacgr_1_2_1/eacgr_metamorphic_checks.py",
+  "eacgr_expected_sha256": "50858c5375071847898ae991846db20a8062d888f30652109af1092184ee1d43",
+
+  "clean_5_modes": [
+    {"code": "0", "name": "baseline",      "units": 0, "cost_scale": "0",     "efficacy": "0",   "priority_boost": 0},
+    {"code": "1", "name": "shield_1",      "units": 1, "cost_scale": "1",     "efficacy": "1/2", "priority_boost": 0},
+    {"code": "2", "name": "shield_prio_1", "units": 1, "cost_scale": "13/10", "efficacy": "1/2", "priority_boost": 1},
+    {"code": "3", "name": "full_shield",   "units": 2, "cost_scale": "2",     "efficacy": "1",   "priority_boost": 0},
+    {"code": "4", "name": "full_prio_2",   "units": 2, "cost_scale": "23/10", "efficacy": "1",   "priority_boost": 2}
+  ],
+
+  "shared_model_params": {
+    "team_count": 3,
+    "cap_by_k": {
+      "2": {"cap_base": 1, "cap_add": 2},
+      "3": {"cap_base": 2, "cap_add": 2},
+      "4": {"cap_base": 3, "cap_add": 2},
+      "5": {"cap_base": 3, "cap_add": 3}
+    },
+    "ncu_scale": 100,
+    "late_rates_base_k3": ["2/5", "1/2", "3/5"],
+    "late_rate_range": ["2/5", "3/5"],
+    "q_proj_base": "1/2",
+    "q_proj_mode": "leader_only",
+    "unit_mitigation_cost": "6/5",
+    "deadline_slack_ratio": "21/20",
+    "expansion_fee_ncu": "46",
+    "calibrated_regime": {
+      "deadline_slack_ratio": "3/2",
+      "expansion_fee_mode": "20pct_b0_train",
+      "expansion_fee_train_frac": "1/5"
+    },
+    "expansion_fee_b0_target_band": [0.15, 0.30],
+    "evidence_fee_ncu": "1/10",
+    "signal_channel_p_x1_given_z": ["0", "1"],
+    "mc_draws": 128,
+    "eval_banks": 5,
+    "eval_draws_per_bank": 64,
+    "quantization_step_den": 20,
+    "max_excess_overrun_mult": "3",
+    "b6a_rsem_z": 1.645,
+    "b6b2_mid_fraction": "9/20",
+    "b6b2_default_kappa": "1/2",
+    "b6b2_default_quantile": 0.75,
+    "b6b2_stage2_unbiased_draws": 64,
+    "b6b2_stage2_unbiased_draws_large": 32,
+    "symlp_max_cells_k_le_4": 4096,
+    "symlp_max_cells_k_ge_5": 512,
+    "symlp_max_wall_s_k_ge_5": 4.0,
+    "named_quota_default_nonneg_tau": true
+  },
+
+  "track_a_tawos": {
+    "sql_relpath": "data/TAWOS/TAWOS.sql/TAWOS.sql",
+    "included_projects": ["DM", "STL", "XD", "MESOS", "MULE"],
+    "excluded_projects": ["MDL"],
+    "primary_leakage_policy": "OptionA_NoPostSP_NoPostSprint_PreStartChangeLog_WSExactIntegral",
+    "sensitivity_leakage_policy": "OptionB_NoPostSP_Only_PreStartChangeLog_WSExactIntegral",
+    "min_clean_issues_per_sprint": 8,
+    "overrun_ratio_threshold": 1.25,
+    "min_historical_closures_for_competency": 2,
+    "rolling_min_train_sprints": 3,
+    "rolling_decay_half_life_sprints": 36.0,
+    "hierarchical_prior_strength": 6.0,
+    "max_sprints_per_project_track_a": 12,
+    "track_a_half_filter": "2H",
+    "require_known_prestart_assignee": true,
+    "drop_unassigned_comp_m1": true,
+    "seed": 2026121001,
+    "counterfactual_grid": {
+      "efficacy_discounts": ["1/2", "3/4", "1"],
+      "cost_mults": ["1/2", "1", "2"]
+    }
+  },
+
+  "track_b_mslib": {
+    "mslib_dir_relpath": "data_generation/benchmarks/MSLIB_v2_2",
+    "excluded_construction_set5_ids": [4, 5, 6],
+    "set1_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+    "holdout_set1_ids": [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28],
+    "set5_software_strata": {
+      "Set5_Software_Orig": [1, 2, 3, 7],
+      "Set5_Software_Scarce": [8, 9, 12, 13, 16, 17],
+      "Set5_Software_Levels3": [23, 27, 31, 35, 36, 39]
+    },
+    "mc_seed": 2026122001,
+    "holdout_mc_seed": 2026123001,
+    "eval_seeds": [2026122101, 2026122102, 2026122103, 2026122104, 2026122105],
+    "scalability_k_values": [2, 3, 4, 5],
+    "scalability_projects": [
+      {"zip": "MSLIB1.zip", "filename": "MSLIB_Set1_1.msrcp", "id": "MSLIB_Set1_01", "subset": "Set1_Synthetic"},
+      {"zip": "MSLIB1.zip", "filename": "MSLIB_Set1_2.msrcp", "id": "MSLIB_Set1_02", "subset": "Set1_Synthetic"},
+      {"zip": "MSLIB5.zip", "filename": "MSLIB_Set5_7.msrcp", "id": "MSLIB_Set5_07", "subset": "Set5_Software_Orig"},
+      {"zip": "MSLIB5.zip", "filename": "MSLIB_Set5_16.msrcp", "id": "MSLIB_Set5_16", "subset": "Set5_Software_Scarce"},
+      {"zip": "MSLIB5.zip", "filename": "MSLIB_SET5_31.msrcp", "id": "MSLIB_SET5_31", "subset": "Set5_Software_Levels3"},
+      {"zip": "MSLIB5.zip", "filename": "MSLIB_SET5_36.msrcp", "id": "MSLIB_SET5_36", "subset": "Set5_Software_Levels3"}
+    ]
+  },
+
+  "sensitivity_pack": {
+    "representative_set1_ids": [1, 2, 3, 4, 5, 6],
+    "representative_set5_ids": [1, 2, 3, 7, 12, 16, 31, 36],
+    "expansion_fee_grid_ncu": ["6", "25", "35", "46", "50", "55"],
+    "mc_draws_grid": [16, 32, 64, 128, 256],
+    "efficacy_discounts": ["1/2", "3/4", "1"],
+    "cost_mults": ["1/2", "1", "2"],
+    "goodhart_flip_rates": [0.0, 0.15, 0.30, 0.50],
+    "reactive_kappas": ["0", "1/4", "1/2", "1", "2"],
+    "reactive_quantiles": [0.50, 0.75, 0.90]
+  },
+
+  "meta_audit_gate_thresholds": {
+    "gate1_min_projects_pass_of_5": 4,
+    "gate2_set1_fb_impl_min_pct": 95.0,
+    "gate2_2d_unique_oos_regret_red_min_pct": 90.0,
+    "gate2_wilcoxon_alpha": 0.01
+  }
+}

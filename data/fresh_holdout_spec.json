@@ -1,0 +1,2350 @@
+{
+  "base_seed": 2026112501,
+  "targets": {
+    "1": 60,
+    "2": 30,
+    "3": 30,
+    "4": 30
+  },
+  "n_reserve": 20,
+  "sets": {
+    "Set1": {
+      "primary": [
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1048.msrcp",
+          "id": "MSLIB_Set1_01048",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 42,
+          "n_skills": 4,
+          "pred_sha256_12": "2298ce42e2fe"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_3646.msrcp",
+          "id": "MSLIB_Set1_03646",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 14,
+          "n_skills": 4,
+          "pred_sha256_12": "95b21e9f2bf6"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1576.msrcp",
+          "id": "MSLIB_Set1_01576",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 51,
+          "n_skills": 4,
+          "pred_sha256_12": "bc778fd759d8"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1561.msrcp",
+          "id": "MSLIB_Set1_01561",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 29,
+          "n_skills": 4,
+          "pred_sha256_12": "e01b94153380"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4947.msrcp",
+          "id": "MSLIB_Set1_04947",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 231,
+          "n_skills": 4,
+          "pred_sha256_12": "dedc62dff691"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_2821.msrcp",
+          "id": "MSLIB_Set1_02821",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 20,
+          "n_skills": 4,
+          "pred_sha256_12": "3c6892f9aded"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_512.msrcp",
+          "id": "MSLIB_Set1_00512",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 43,
+          "n_skills": 4,
+          "pred_sha256_12": "b10fa5e55467"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5595.msrcp",
+          "id": "MSLIB_Set1_05595",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 49,
+          "n_skills": 4,
+          "pred_sha256_12": "d7858f1052da"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_3469.msrcp",
+          "id": "MSLIB_Set1_03469",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 91,
+          "n_skills": 4,
+          "pred_sha256_12": "29fee84081c9"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4848.msrcp",
+          "id": "MSLIB_Set1_04848",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 108,
+          "n_skills": 4,
+          "pred_sha256_12": "c84cca0590dd"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4432.msrcp",
+          "id": "MSLIB_Set1_04432",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 55,
+          "n_skills": 4,
+          "pred_sha256_12": "d26dbae93648"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_669.msrcp",
+          "id": "MSLIB_Set1_00669",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 13,
+          "n_skills": 4,
+          "pred_sha256_12": "6f335e867270"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_2429.msrcp",
+          "id": "MSLIB_Set1_02429",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 101,
+          "n_skills": 4,
+          "pred_sha256_12": "efd1ba652053"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_6099.msrcp",
+          "id": "MSLIB_Set1_06099",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 57,
+          "n_skills": 4,
+          "pred_sha256_12": "94077b071878"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5389.msrcp",
+          "id": "MSLIB_Set1_05389",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 27,
+          "n_skills": 4,
+          "pred_sha256_12": "d0047d022e86"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_2946.msrcp",
+          "id": "MSLIB_Set1_02946",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 35,
+          "n_skills": 4,
+          "pred_sha256_12": "17a8d36e41d9"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4049.msrcp",
+          "id": "MSLIB_Set1_04049",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 28,
+          "n_skills": 4,
+          "pred_sha256_12": "df6b89ee2095"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_2315.msrcp",
+          "id": "MSLIB_Set1_02315",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 12,
+          "n_skills": 4,
+          "pred_sha256_12": "f3da6288f72c"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_282.msrcp",
+          "id": "MSLIB_Set1_00282",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 41,
+          "n_skills": 4,
+          "pred_sha256_12": "bf72f84726da"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5331.msrcp",
+          "id": "MSLIB_Set1_05331",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 18,
+          "n_skills": 4,
+          "pred_sha256_12": "f7c4030cc1c7"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5867.msrcp",
+          "id": "MSLIB_Set1_05867",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 89,
+          "n_skills": 4,
+          "pred_sha256_12": "a494642d8fa2"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5533.msrcp",
+          "id": "MSLIB_Set1_05533",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 37,
+          "n_skills": 4,
+          "pred_sha256_12": "09be2af58dba"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_3691.msrcp",
+          "id": "MSLIB_Set1_03691",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 22,
+          "n_skills": 4,
+          "pred_sha256_12": "9c4cbf2b1713"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_6326.msrcp",
+          "id": "MSLIB_Set1_06326",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 42,
+          "n_skills": 4,
+          "pred_sha256_12": "894870d1663b"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_6338.msrcp",
+          "id": "MSLIB_Set1_06338",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 30,
+          "n_skills": 4,
+          "pred_sha256_12": "e72a185d6361"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_790.msrcp",
+          "id": "MSLIB_Set1_00790",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 44,
+          "n_skills": 4,
+          "pred_sha256_12": "43c1550acc3a"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_85.msrcp",
+          "id": "MSLIB_Set1_00085",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 22,
+          "n_skills": 4,
+          "pred_sha256_12": "f8d3ebc2fe07"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1343.msrcp",
+          "id": "MSLIB_Set1_01343",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 13,
+          "n_skills": 4,
+          "pred_sha256_12": "a73472c3522b"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4123.msrcp",
+          "id": "MSLIB_Set1_04123",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 28,
+          "n_skills": 4,
+          "pred_sha256_12": "45600e06c568"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_473.msrcp",
+          "id": "MSLIB_Set1_00473",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 60,
+          "n_skills": 4,
+          "pred_sha256_12": "7f84f972f1d0"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_6579.msrcp",
+          "id": "MSLIB_Set1_06579",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 124,
+          "n_skills": 4,
+          "pred_sha256_12": "231f0ee938a8"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_840.msrcp",
+          "id": "MSLIB_Set1_00840",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 127,
+          "n_skills": 4,
+          "pred_sha256_12": "83cc3dd463e6"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_2618.msrcp",
+          "id": "MSLIB_Set1_02618",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 123,
+          "n_skills": 4,
+          "pred_sha256_12": "90caa320b98d"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4196.msrcp",
+          "id": "MSLIB_Set1_04196",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 56,
+          "n_skills": 4,
+          "pred_sha256_12": "317251e690fd"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1536.msrcp",
+          "id": "MSLIB_Set1_01536",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 28,
+          "n_skills": 4,
+          "pred_sha256_12": "9ede10175367"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_6312.msrcp",
+          "id": "MSLIB_Set1_06312",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 25,
+          "n_skills": 4,
+          "pred_sha256_12": "e5c62ec35f52"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_2402.msrcp",
+          "id": "MSLIB_Set1_02402",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 28,
+          "n_skills": 4,
+          "pred_sha256_12": "d0801d373658"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_570.msrcp",
+          "id": "MSLIB_Set1_00570",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 114,
+          "n_skills": 4,
+          "pred_sha256_12": "1a82f3623871"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_568.msrcp",
+          "id": "MSLIB_Set1_00568",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 108,
+          "n_skills": 4,
+          "pred_sha256_12": "8bcac409cf3e"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_3473.msrcp",
+          "id": "MSLIB_Set1_03473",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 103,
+          "n_skills": 4,
+          "pred_sha256_12": "6a957768bbb6"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1319.msrcp",
+          "id": "MSLIB_Set1_01319",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 303,
+          "n_skills": 4,
+          "pred_sha256_12": "9b4d6492cd95"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5204.msrcp",
+          "id": "MSLIB_Set1_05204",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 148,
+          "n_skills": 4,
+          "pred_sha256_12": "22e09f2b0ca7"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1979.msrcp",
+          "id": "MSLIB_Set1_01979",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 154,
+          "n_skills": 4,
+          "pred_sha256_12": "d804ed4fef4b"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_2479.msrcp",
+          "id": "MSLIB_Set1_02479",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 105,
+          "n_skills": 4,
+          "pred_sha256_12": "a083fd121fc6"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_6084.msrcp",
+          "id": "MSLIB_Set1_06084",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 85,
+          "n_skills": 4,
+          "pred_sha256_12": "85be78e88ead"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_184.msrcp",
+          "id": "MSLIB_Set1_00184",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 15,
+          "n_skills": 4,
+          "pred_sha256_12": "e76ab882f152"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1813.msrcp",
+          "id": "MSLIB_Set1_01813",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 54,
+          "n_skills": 4,
+          "pred_sha256_12": "b6a05e8b136e"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_2073.msrcp",
+          "id": "MSLIB_Set1_02073",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 25,
+          "n_skills": 4,
+          "pred_sha256_12": "199eec71aa87"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1523.msrcp",
+          "id": "MSLIB_Set1_01523",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 46,
+          "n_skills": 4,
+          "pred_sha256_12": "dd56eee556f0"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5570.msrcp",
+          "id": "MSLIB_Set1_05570",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 55,
+          "n_skills": 4,
+          "pred_sha256_12": "1d09fab730eb"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5023.msrcp",
+          "id": "MSLIB_Set1_05023",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 43,
+          "n_skills": 4,
+          "pred_sha256_12": "83c313cb6cf7"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5802.msrcp",
+          "id": "MSLIB_Set1_05802",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 57,
+          "n_skills": 4,
+          "pred_sha256_12": "529ecac58ce5"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5687.msrcp",
+          "id": "MSLIB_Set1_05687",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 28,
+          "n_skills": 4,
+          "pred_sha256_12": "ce080c1b8fd1"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4362.msrcp",
+          "id": "MSLIB_Set1_04362",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 22,
+          "n_skills": 4,
+          "pred_sha256_12": "dce32514740b"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_6512.msrcp",
+          "id": "MSLIB_Set1_06512",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 72,
+          "n_skills": 4,
+          "pred_sha256_12": "6d19c4aae990"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4039.msrcp",
+          "id": "MSLIB_Set1_04039",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 20,
+          "n_skills": 4,
+          "pred_sha256_12": "eb5a5d0aed10"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1595.msrcp",
+          "id": "MSLIB_Set1_01595",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 25,
+          "n_skills": 4,
+          "pred_sha256_12": "87ed8e0328e2"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_3590.msrcp",
+          "id": "MSLIB_Set1_03590",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 146,
+          "n_skills": 4,
+          "pred_sha256_12": "4a3a8c8cb268"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_526.msrcp",
+          "id": "MSLIB_Set1_00526",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 71,
+          "n_skills": 4,
+          "pred_sha256_12": "2ae4d3188036"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_2271.msrcp",
+          "id": "MSLIB_Set1_02271",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 166,
+          "n_skills": 4,
+          "pred_sha256_12": "c350cdab81e1"
+        }
+      ],
+      "reserve": [
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5659.msrcp",
+          "id": "MSLIB_Set1_05659",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 21,
+          "n_skills": 4,
+          "pred_sha256_12": "cba934fa0afe"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_745.msrcp",
+          "id": "MSLIB_Set1_00745",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 49,
+          "n_skills": 4,
+          "pred_sha256_12": "c62270f0be2c"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_918.msrcp",
+          "id": "MSLIB_Set1_00918",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 126,
+          "n_skills": 4,
+          "pred_sha256_12": "219a98f5cb14"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_3352.msrcp",
+          "id": "MSLIB_Set1_03352",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 32,
+          "n_skills": 4,
+          "pred_sha256_12": "316ad6c7d716"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5725.msrcp",
+          "id": "MSLIB_Set1_05725",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 47,
+          "n_skills": 4,
+          "pred_sha256_12": "22cdd4f2cfef"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1408.msrcp",
+          "id": "MSLIB_Set1_01408",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 24,
+          "n_skills": 4,
+          "pred_sha256_12": "cbddc2e9cb77"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5724.msrcp",
+          "id": "MSLIB_Set1_05724",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 46,
+          "n_skills": 4,
+          "pred_sha256_12": "3f8be3199581"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_3723.msrcp",
+          "id": "MSLIB_Set1_03723",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 30,
+          "n_skills": 4,
+          "pred_sha256_12": "260bf5689c2a"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4269.msrcp",
+          "id": "MSLIB_Set1_04269",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 30,
+          "n_skills": 4,
+          "pred_sha256_12": "3b752d5292c7"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_136.msrcp",
+          "id": "MSLIB_Set1_00136",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 29,
+          "n_skills": 4,
+          "pred_sha256_12": "4aca99be02e8"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_6136.msrcp",
+          "id": "MSLIB_Set1_06136",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 100,
+          "n_skills": 4,
+          "pred_sha256_12": "a59216a6bd22"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4699.msrcp",
+          "id": "MSLIB_Set1_04699",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 41,
+          "n_skills": 4,
+          "pred_sha256_12": "2c6f41251b48"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4531.msrcp",
+          "id": "MSLIB_Set1_04531",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 44,
+          "n_skills": 4,
+          "pred_sha256_12": "58c5f58a2123"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_3488.msrcp",
+          "id": "MSLIB_Set1_03488",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 74,
+          "n_skills": 4,
+          "pred_sha256_12": "c828892afdd5"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5839.msrcp",
+          "id": "MSLIB_Set1_05839",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 83,
+          "n_skills": 4,
+          "pred_sha256_12": "ab2228805161"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5123.msrcp",
+          "id": "MSLIB_Set1_05123",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 139,
+          "n_skills": 4,
+          "pred_sha256_12": "1f523da63cee"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_4097.msrcp",
+          "id": "MSLIB_Set1_04097",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 27,
+          "n_skills": 4,
+          "pred_sha256_12": "6bea881bc5cd"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_1257.msrcp",
+          "id": "MSLIB_Set1_01257",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 247,
+          "n_skills": 4,
+          "pred_sha256_12": "526cf67942a0"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_5684.msrcp",
+          "id": "MSLIB_Set1_05684",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 26,
+          "n_skills": 4,
+          "pred_sha256_12": "4d7b9d9c4195"
+        },
+        {
+          "zip": "MSLIB1.zip",
+          "filename": "MSLIB_Set1_696.msrcp",
+          "id": "MSLIB_Set1_00696",
+          "subset": "Set1_Fresh",
+          "n_tasks": 30,
+          "n_workers": 17,
+          "n_skills": 4,
+          "pred_sha256_12": "34e65721ab3f"
+        }
+      ],
+      "scanned": 81,
+      "skipped_duplicate_network": 1,
+      "excluded_non_canonical_entries": []
+    },
+    "Set2": {
+      "primary": [
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_914.msrcp",
+          "id": "MSLIB_Set2_00914",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 23,
+          "n_skills": 4,
+          "pred_sha256_12": "681e3a5552c7"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_6415.msrcp",
+          "id": "MSLIB_Set2_06415",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 407,
+          "n_skills": 4,
+          "pred_sha256_12": "a154be514b08"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_5233.msrcp",
+          "id": "MSLIB_Set2_05233",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 243,
+          "n_skills": 4,
+          "pred_sha256_12": "4c3badf9114c"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_540.msrcp",
+          "id": "MSLIB_Set2_00540",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 160,
+          "n_skills": 4,
+          "pred_sha256_12": "44f7cba80595"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_2810.msrcp",
+          "id": "MSLIB_Set2_02810",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 115,
+          "n_skills": 4,
+          "pred_sha256_12": "bbfda7cef220"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_7227.msrcp",
+          "id": "MSLIB_Set2_07227",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 35,
+          "n_skills": 4,
+          "pred_sha256_12": "39d1e919fa21"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_7987.msrcp",
+          "id": "MSLIB_Set2_07987",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 75,
+          "n_skills": 4,
+          "pred_sha256_12": "58c1504aa24d"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_3848.msrcp",
+          "id": "MSLIB_Set2_03848",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 88,
+          "n_skills": 4,
+          "pred_sha256_12": "7b85b4850534"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_2644.msrcp",
+          "id": "MSLIB_Set2_02644",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 34,
+          "n_skills": 4,
+          "pred_sha256_12": "3fb92e7cd7c3"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_8614.msrcp",
+          "id": "MSLIB_Set2_08614",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 68,
+          "n_skills": 4,
+          "pred_sha256_12": "3d8295b42a00"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_6213.msrcp",
+          "id": "MSLIB_Set2_06213",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 79,
+          "n_skills": 4,
+          "pred_sha256_12": "627b1f962434"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_3857.msrcp",
+          "id": "MSLIB_Set2_03857",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 154,
+          "n_skills": 4,
+          "pred_sha256_12": "30686cab7834"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_6265.msrcp",
+          "id": "MSLIB_Set2_06265",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 271,
+          "n_skills": 4,
+          "pred_sha256_12": "a89cc66491e1"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_2652.msrcp",
+          "id": "MSLIB_Set2_02652",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 67,
+          "n_skills": 4,
+          "pred_sha256_12": "968ffd31c4b2"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_8512.msrcp",
+          "id": "MSLIB_Set2_08512",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 142,
+          "n_skills": 4,
+          "pred_sha256_12": "055fa48ee581"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_7668.msrcp",
+          "id": "MSLIB_Set2_07668",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 73,
+          "n_skills": 4,
+          "pred_sha256_12": "5c6f1688c474"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_5748.msrcp",
+          "id": "MSLIB_Set2_05748",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 105,
+          "n_skills": 4,
+          "pred_sha256_12": "b62bfd245ed4"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_2262.msrcp",
+          "id": "MSLIB_Set2_02262",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 27,
+          "n_skills": 4,
+          "pred_sha256_12": "58d4a5a26c26"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_2145.msrcp",
+          "id": "MSLIB_Set2_02145",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 47,
+          "n_skills": 4,
+          "pred_sha256_12": "b697b6dfe755"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_1498.msrcp",
+          "id": "MSLIB_Set2_01498",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 126,
+          "n_skills": 4,
+          "pred_sha256_12": "8035081abfb6"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_3018.msrcp",
+          "id": "MSLIB_Set2_03018",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 19,
+          "n_skills": 4,
+          "pred_sha256_12": "2bc2805197c9"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_6743.msrcp",
+          "id": "MSLIB_Set2_06743",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 182,
+          "n_skills": 4,
+          "pred_sha256_12": "91203bfe3147"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_2117.msrcp",
+          "id": "MSLIB_Set2_02117",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 29,
+          "n_skills": 4,
+          "pred_sha256_12": "3c90c94736ad"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_6166.msrcp",
+          "id": "MSLIB_Set2_06166",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 44,
+          "n_skills": 4,
+          "pred_sha256_12": "a77dbc0986d0"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_6083.msrcp",
+          "id": "MSLIB_Set2_06083",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 99,
+          "n_skills": 4,
+          "pred_sha256_12": "2271960f79de"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_5840.msrcp",
+          "id": "MSLIB_Set2_05840",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 315,
+          "n_skills": 4,
+          "pred_sha256_12": "c09cf2a07a3b"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_6098.msrcp",
+          "id": "MSLIB_Set2_06098",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 69,
+          "n_skills": 4,
+          "pred_sha256_12": "4aed96470759"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_7835.msrcp",
+          "id": "MSLIB_Set2_07835",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 26,
+          "n_skills": 4,
+          "pred_sha256_12": "84ff8e68a778"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_7710.msrcp",
+          "id": "MSLIB_Set2_07710",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 276,
+          "n_skills": 4,
+          "pred_sha256_12": "393f99410491"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_3032.msrcp",
+          "id": "MSLIB_Set2_03032",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 18,
+          "n_skills": 4,
+          "pred_sha256_12": "7df0df0e2e8b"
+        }
+      ],
+      "reserve": [
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_8203.msrcp",
+          "id": "MSLIB_Set2_08203",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 265,
+          "n_skills": 4,
+          "pred_sha256_12": "63f862f600f5"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_5728.msrcp",
+          "id": "MSLIB_Set2_05728",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 60,
+          "n_skills": 4,
+          "pred_sha256_12": "1b37c2f68614"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_885.msrcp",
+          "id": "MSLIB_Set2_00885",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 80,
+          "n_skills": 4,
+          "pred_sha256_12": "092c27a0fc62"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_1636.msrcp",
+          "id": "MSLIB_Set2_01636",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 152,
+          "n_skills": 4,
+          "pred_sha256_12": "7e8084985a4c"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_3347.msrcp",
+          "id": "MSLIB_Set2_03347",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 105,
+          "n_skills": 4,
+          "pred_sha256_12": "d58a49a73fe1"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_4426.msrcp",
+          "id": "MSLIB_Set2_04426",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 112,
+          "n_skills": 4,
+          "pred_sha256_12": "108c9794afc1"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_6253.msrcp",
+          "id": "MSLIB_Set2_06253",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 186,
+          "n_skills": 4,
+          "pred_sha256_12": "b77b21519563"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_7413.msrcp",
+          "id": "MSLIB_Set2_07413",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 65,
+          "n_skills": 4,
+          "pred_sha256_12": "6d6b12c15fec"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_6803.msrcp",
+          "id": "MSLIB_Set2_06803",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 124,
+          "n_skills": 4,
+          "pred_sha256_12": "47e7d9d60187"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_6874.msrcp",
+          "id": "MSLIB_Set2_06874",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 120,
+          "n_skills": 4,
+          "pred_sha256_12": "13c371e58ea4"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_8360.msrcp",
+          "id": "MSLIB_Set2_08360",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 469,
+          "n_skills": 4,
+          "pred_sha256_12": "b59081b9f707"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_5043.msrcp",
+          "id": "MSLIB_Set2_05043",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 60,
+          "n_skills": 4,
+          "pred_sha256_12": "7a36cf69aa43"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_4071.msrcp",
+          "id": "MSLIB_Set2_04071",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 61,
+          "n_skills": 4,
+          "pred_sha256_12": "311ccfd6607f"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_2322.msrcp",
+          "id": "MSLIB_Set2_02322",
+          "subset": "Set2_Fresh",
+          "n_tasks": 30,
+          "n_workers": 86,
+          "n_skills": 4,
+          "pred_sha256_12": "bf7f8d1b00d2"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_4225.msrcp",
+          "id": "MSLIB_Set2_04225",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 27,
+          "n_skills": 4,
+          "pred_sha256_12": "1b41a4d88191"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_4224.msrcp",
+          "id": "MSLIB_Set2_04224",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 26,
+          "n_skills": 4,
+          "pred_sha256_12": "edd52da51351"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_7044.msrcp",
+          "id": "MSLIB_Set2_07044",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 517,
+          "n_skills": 4,
+          "pred_sha256_12": "1cd5fe9d5f37"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_4095.msrcp",
+          "id": "MSLIB_Set2_04095",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 110,
+          "n_skills": 4,
+          "pred_sha256_12": "3ea5ad931a0c"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_8821.msrcp",
+          "id": "MSLIB_Set2_08821",
+          "subset": "Set2_Fresh",
+          "n_tasks": 90,
+          "n_workers": 176,
+          "n_skills": 4,
+          "pred_sha256_12": "e50e82cd968a"
+        },
+        {
+          "zip": "MSLIB2.zip",
+          "filename": "MSLIB_Set2_4591.msrcp",
+          "id": "MSLIB_Set2_04591",
+          "subset": "Set2_Fresh",
+          "n_tasks": 60,
+          "n_workers": 95,
+          "n_skills": 4,
+          "pred_sha256_12": "17d265c0aae3"
+        }
+      ],
+      "scanned": 50,
+      "skipped_duplicate_network": 0,
+      "excluded_non_canonical_entries": [
+        "MSLIB2/MSLIB_Set2_3563 copy.msrcp"
+      ]
+    },
+    "Set3": {
+      "primary": [
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_9770.msrcp",
+          "id": "MSLIB_Set3_09770",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 34,
+          "n_skills": 4,
+          "pred_sha256_12": "abd4df972129"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_1900.msrcp",
+          "id": "MSLIB_Set3_01900",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 53,
+          "n_skills": 4,
+          "pred_sha256_12": "13c91ac6ca0c"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_10980.msrcp",
+          "id": "MSLIB_Set3_10980",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 128,
+          "n_skills": 4,
+          "pred_sha256_12": "3c761d3ddd80"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_9060.msrcp",
+          "id": "MSLIB_Set3_09060",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 51,
+          "n_skills": 4,
+          "pred_sha256_12": "621f7470d815"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_8718.msrcp",
+          "id": "MSLIB_Set3_08718",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 72,
+          "n_skills": 4,
+          "pred_sha256_12": "76957bb8ed5f"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_5872.msrcp",
+          "id": "MSLIB_Set3_05872",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 64,
+          "n_skills": 4,
+          "pred_sha256_12": "0500a8e6f132"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_9056.msrcp",
+          "id": "MSLIB_Set3_09056",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 54,
+          "n_skills": 4,
+          "pred_sha256_12": "821c59e4c3a6"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_3526.msrcp",
+          "id": "MSLIB_Set3_03526",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 150,
+          "n_skills": 4,
+          "pred_sha256_12": "9a67b8ffdf22"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_5607.msrcp",
+          "id": "MSLIB_Set3_05607",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 54,
+          "n_skills": 4,
+          "pred_sha256_12": "f5a098478349"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_2303.msrcp",
+          "id": "MSLIB_Set3_02303",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 259,
+          "n_skills": 4,
+          "pred_sha256_12": "41e557edd932"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_446.msrcp",
+          "id": "MSLIB_Set3_00446",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 54,
+          "n_skills": 4,
+          "pred_sha256_12": "92b7df4ab5a3"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_9317.msrcp",
+          "id": "MSLIB_Set3_09317",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 148,
+          "n_skills": 4,
+          "pred_sha256_12": "447e17506710"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_4413.msrcp",
+          "id": "MSLIB_Set3_04413",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 70,
+          "n_skills": 4,
+          "pred_sha256_12": "9c3bcc858c60"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_7399.msrcp",
+          "id": "MSLIB_Set3_07399",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 14,
+          "n_skills": 4,
+          "pred_sha256_12": "26d2eb2f0c15"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_10693.msrcp",
+          "id": "MSLIB_Set3_10693",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 12,
+          "n_skills": 4,
+          "pred_sha256_12": "5f7ab17a15e0"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_816.msrcp",
+          "id": "MSLIB_Set3_00816",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 40,
+          "n_skills": 4,
+          "pred_sha256_12": "b213d6ccdd9b"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_5344.msrcp",
+          "id": "MSLIB_Set3_05344",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 71,
+          "n_skills": 4,
+          "pred_sha256_12": "a8c20af33cb6"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_9527.msrcp",
+          "id": "MSLIB_Set3_09527",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 6,
+          "n_skills": 4,
+          "pred_sha256_12": "dd47f72e3ad1"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_6438.msrcp",
+          "id": "MSLIB_Set3_06438",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 148,
+          "n_skills": 4,
+          "pred_sha256_12": "81512a7bda24"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_10529.msrcp",
+          "id": "MSLIB_Set3_10529",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 115,
+          "n_skills": 4,
+          "pred_sha256_12": "30309ab0feb9"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_1421.msrcp",
+          "id": "MSLIB_Set3_01421",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 101,
+          "n_skills": 4,
+          "pred_sha256_12": "26bf5c5d07ec"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_1755.msrcp",
+          "id": "MSLIB_Set3_01755",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 120,
+          "n_skills": 4,
+          "pred_sha256_12": "dfc2650e079e"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_11358.msrcp",
+          "id": "MSLIB_Set3_11358",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 44,
+          "n_skills": 4,
+          "pred_sha256_12": "9969e0637cd9"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_10167.msrcp",
+          "id": "MSLIB_Set3_10167",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 25,
+          "n_skills": 4,
+          "pred_sha256_12": "a63d88f3863c"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_8315.msrcp",
+          "id": "MSLIB_Set3_08315",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 150,
+          "n_skills": 4,
+          "pred_sha256_12": "fa5851ea0cc4"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_3165.msrcp",
+          "id": "MSLIB_Set3_03165",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 53,
+          "n_skills": 4,
+          "pred_sha256_12": "175728afbb2b"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_7441.msrcp",
+          "id": "MSLIB_Set3_07441",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 27,
+          "n_skills": 4,
+          "pred_sha256_12": "96a0c868a572"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_4433.msrcp",
+          "id": "MSLIB_Set3_04433",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 69,
+          "n_skills": 4,
+          "pred_sha256_12": "10c0eb8442c7"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_7405.msrcp",
+          "id": "MSLIB_Set3_07405",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 30,
+          "n_skills": 4,
+          "pred_sha256_12": "0838e4ab1cce"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_3493.msrcp",
+          "id": "MSLIB_Set3_03493",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 47,
+          "n_skills": 4,
+          "pred_sha256_12": "97d16946ae44"
+        }
+      ],
+      "reserve": [
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_7727.msrcp",
+          "id": "MSLIB_Set3_07727",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 13,
+          "n_skills": 4,
+          "pred_sha256_12": "b6463ec7a0d1"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_9399.msrcp",
+          "id": "MSLIB_Set3_09399",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 80,
+          "n_skills": 4,
+          "pred_sha256_12": "f89a361d9c12"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_1301.msrcp",
+          "id": "MSLIB_Set3_01301",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 29,
+          "n_skills": 4,
+          "pred_sha256_12": "6bee6307dfc3"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_3972.msrcp",
+          "id": "MSLIB_Set3_03972",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 126,
+          "n_skills": 4,
+          "pred_sha256_12": "8852805e21d5"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_4850.msrcp",
+          "id": "MSLIB_Set3_04850",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 13,
+          "n_skills": 4,
+          "pred_sha256_12": "7565ca7cc1ff"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_11171.msrcp",
+          "id": "MSLIB_Set3_11171",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 136,
+          "n_skills": 4,
+          "pred_sha256_12": "80a875c5ea55"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_1281.msrcp",
+          "id": "MSLIB_Set3_01281",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 21,
+          "n_skills": 4,
+          "pred_sha256_12": "ad33743ddd5b"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_5963.msrcp",
+          "id": "MSLIB_Set3_05963",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 13,
+          "n_skills": 4,
+          "pred_sha256_12": "fed25fcc98bc"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_2728.msrcp",
+          "id": "MSLIB_Set3_02728",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 41,
+          "n_skills": 4,
+          "pred_sha256_12": "9eea0f2651db"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_11753.msrcp",
+          "id": "MSLIB_Set3_11753",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 243,
+          "n_skills": 4,
+          "pred_sha256_12": "db358b8e5367"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_6566.msrcp",
+          "id": "MSLIB_Set3_06566",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 15,
+          "n_skills": 4,
+          "pred_sha256_12": "ebd546deb588"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_2865.msrcp",
+          "id": "MSLIB_Set3_02865",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 32,
+          "n_skills": 4,
+          "pred_sha256_12": "65f7653e0cef"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_5456.msrcp",
+          "id": "MSLIB_Set3_05456",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 12,
+          "n_skills": 4,
+          "pred_sha256_12": "19c8291ec230"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_11752.msrcp",
+          "id": "MSLIB_Set3_11752",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 254,
+          "n_skills": 4,
+          "pred_sha256_12": "7cc7db196343"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_5052.msrcp",
+          "id": "MSLIB_Set3_05052",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 37,
+          "n_skills": 4,
+          "pred_sha256_12": "624c0d6d5eb6"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_6660.msrcp",
+          "id": "MSLIB_Set3_06660",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 70,
+          "n_skills": 4,
+          "pred_sha256_12": "746235f1003a"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_7762.msrcp",
+          "id": "MSLIB_Set3_07762",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 13,
+          "n_skills": 4,
+          "pred_sha256_12": "1762c93bfe91"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_2722.msrcp",
+          "id": "MSLIB_Set3_02722",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 37,
+          "n_skills": 4,
+          "pred_sha256_12": "26129f088740"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_6873.msrcp",
+          "id": "MSLIB_Set3_06873",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 163,
+          "n_skills": 4,
+          "pred_sha256_12": "9a376ae8bab0"
+        },
+        {
+          "zip": "MSLIB3.zip",
+          "filename": "MSLIB_Set3_11797.msrcp",
+          "id": "MSLIB_Set3_11797",
+          "subset": "Set3_Fresh",
+          "n_tasks": 30,
+          "n_workers": 148,
+          "n_skills": 4,
+          "pred_sha256_12": "9dda2b76dbc0"
+        }
+      ],
+      "scanned": 56,
+      "skipped_duplicate_network": 6,
+      "excluded_non_canonical_entries": []
+    },
+    "Set4": {
+      "primary": [
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3505.msrcp",
+          "id": "MSLIB_Set4_03505",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 86,
+          "n_skills": 4,
+          "pred_sha256_12": "58faaa575b3d"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2965.msrcp",
+          "id": "MSLIB_Set4_02965",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 39,
+          "n_skills": 4,
+          "pred_sha256_12": "33b5073db927"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3070.msrcp",
+          "id": "MSLIB_Set4_03070",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 60,
+          "n_skills": 4,
+          "pred_sha256_12": "40ce1d79ecc9"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_1223.msrcp",
+          "id": "MSLIB_Set4_01223",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 17,
+          "n_skills": 4,
+          "pred_sha256_12": "dcaf7f1413ae"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_4775.msrcp",
+          "id": "MSLIB_Set4_04775",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 15,
+          "n_skills": 4,
+          "pred_sha256_12": "f71f63a1d069"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_4408.msrcp",
+          "id": "MSLIB_Set4_04408",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 16,
+          "n_skills": 4,
+          "pred_sha256_12": "92bbb803e431"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2079.msrcp",
+          "id": "MSLIB_Set4_02079",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 61,
+          "n_skills": 4,
+          "pred_sha256_12": "02145feec874"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3589.msrcp",
+          "id": "MSLIB_Set4_03589",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 98,
+          "n_skills": 4,
+          "pred_sha256_12": "ebbaeb14490d"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2759.msrcp",
+          "id": "MSLIB_Set4_02759",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 21,
+          "n_skills": 4,
+          "pred_sha256_12": "c40767043564"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_111.msrcp",
+          "id": "MSLIB_Set4_00111",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 9,
+          "n_skills": 4,
+          "pred_sha256_12": "df384d71c882"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_4268.msrcp",
+          "id": "MSLIB_Set4_04268",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 110,
+          "n_skills": 4,
+          "pred_sha256_12": "dd5090b772e9"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2934.msrcp",
+          "id": "MSLIB_Set4_02934",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 30,
+          "n_skills": 4,
+          "pred_sha256_12": "0509b02b0a71"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_1913.msrcp",
+          "id": "MSLIB_Set4_01913",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 78,
+          "n_skills": 4,
+          "pred_sha256_12": "8a7619ff42d9"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3041.msrcp",
+          "id": "MSLIB_Set4_03041",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 41,
+          "n_skills": 4,
+          "pred_sha256_12": "71218a547578"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2818.msrcp",
+          "id": "MSLIB_Set4_02818",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 42,
+          "n_skills": 4,
+          "pred_sha256_12": "96c73434741c"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_724.msrcp",
+          "id": "MSLIB_Set4_00724",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 27,
+          "n_skills": 4,
+          "pred_sha256_12": "53b794cdf6ec"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_4560.msrcp",
+          "id": "MSLIB_Set4_04560",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 13,
+          "n_skills": 4,
+          "pred_sha256_12": "d1e229cad2e0"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3648.msrcp",
+          "id": "MSLIB_Set4_03648",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 93,
+          "n_skills": 4,
+          "pred_sha256_12": "5e16a140e50c"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2037.msrcp",
+          "id": "MSLIB_Set4_02037",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 66,
+          "n_skills": 4,
+          "pred_sha256_12": "1be3d08f79a5"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_1409.msrcp",
+          "id": "MSLIB_Set4_01409",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 26,
+          "n_skills": 4,
+          "pred_sha256_12": "88318a4ca836"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2289.msrcp",
+          "id": "MSLIB_Set4_02289",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 57,
+          "n_skills": 4,
+          "pred_sha256_12": "4fea769a23a0"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3547.msrcp",
+          "id": "MSLIB_Set4_03547",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 37,
+          "n_skills": 4,
+          "pred_sha256_12": "8e64ad1b004b"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_986.msrcp",
+          "id": "MSLIB_Set4_00986",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 14,
+          "n_skills": 4,
+          "pred_sha256_12": "7f49e5b5aac5"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2014.msrcp",
+          "id": "MSLIB_Set4_02014",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 99,
+          "n_skills": 4,
+          "pred_sha256_12": "3d6fc95e6b68"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_4480.msrcp",
+          "id": "MSLIB_Set4_04480",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 17,
+          "n_skills": 4,
+          "pred_sha256_12": "7fabd8b4780f"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2942.msrcp",
+          "id": "MSLIB_Set4_02942",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 33,
+          "n_skills": 4,
+          "pred_sha256_12": "5869ce3d3e88"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_733.msrcp",
+          "id": "MSLIB_Set4_00733",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 37,
+          "n_skills": 4,
+          "pred_sha256_12": "85c6e8eb0986"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2403.msrcp",
+          "id": "MSLIB_Set4_02403",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 59,
+          "n_skills": 4,
+          "pred_sha256_12": "bf1dde758bd7"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3637.msrcp",
+          "id": "MSLIB_Set4_03637",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 76,
+          "n_skills": 4,
+          "pred_sha256_12": "18a9fe63462b"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_991.msrcp",
+          "id": "MSLIB_Set4_00991",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 14,
+          "n_skills": 4,
+          "pred_sha256_12": "630986507803"
+        }
+      ],
+      "reserve": [
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2833.msrcp",
+          "id": "MSLIB_Set4_02833",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 23,
+          "n_skills": 4,
+          "pred_sha256_12": "714e442ba568"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2602.msrcp",
+          "id": "MSLIB_Set4_02602",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 14,
+          "n_skills": 4,
+          "pred_sha256_12": "c4dfe598c487"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_4101.msrcp",
+          "id": "MSLIB_Set4_04101",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 126,
+          "n_skills": 4,
+          "pred_sha256_12": "8887f2d321e7"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_4616.msrcp",
+          "id": "MSLIB_Set4_04616",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 12,
+          "n_skills": 4,
+          "pred_sha256_12": "50dac57f3414"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_756.msrcp",
+          "id": "MSLIB_Set4_00756",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 33,
+          "n_skills": 4,
+          "pred_sha256_12": "5f3f8b5f39a2"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_1995.msrcp",
+          "id": "MSLIB_Set4_01995",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 66,
+          "n_skills": 4,
+          "pred_sha256_12": "ec4155ec997f"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3184.msrcp",
+          "id": "MSLIB_Set4_03184",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 59,
+          "n_skills": 4,
+          "pred_sha256_12": "5d56f25a8d62"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_4358.msrcp",
+          "id": "MSLIB_Set4_04358",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 126,
+          "n_skills": 4,
+          "pred_sha256_12": "9df71e10bb13"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3131.msrcp",
+          "id": "MSLIB_Set4_03131",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 48,
+          "n_skills": 4,
+          "pred_sha256_12": "33ae1f60ca1f"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3292.msrcp",
+          "id": "MSLIB_Set4_03292",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 48,
+          "n_skills": 4,
+          "pred_sha256_12": "11d0678607fd"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2722.msrcp",
+          "id": "MSLIB_Set4_02722",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 16,
+          "n_skills": 4,
+          "pred_sha256_12": "5df06764caa4"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2899.msrcp",
+          "id": "MSLIB_Set4_02899",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 44,
+          "n_skills": 4,
+          "pred_sha256_12": "97d558405aaa"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3531.msrcp",
+          "id": "MSLIB_Set4_03531",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 99,
+          "n_skills": 4,
+          "pred_sha256_12": "efd5b9fd1deb"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_4698.msrcp",
+          "id": "MSLIB_Set4_04698",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 14,
+          "n_skills": 4,
+          "pred_sha256_12": "8f90a0b3a9e0"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_541.msrcp",
+          "id": "MSLIB_Set4_00541",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 20,
+          "n_skills": 4,
+          "pred_sha256_12": "8608e6741dac"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_1222.msrcp",
+          "id": "MSLIB_Set4_01222",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 17,
+          "n_skills": 4,
+          "pred_sha256_12": "ba20cab4ee76"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3873.msrcp",
+          "id": "MSLIB_Set4_03873",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 73,
+          "n_skills": 4,
+          "pred_sha256_12": "19403b4eeaa6"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_4488.msrcp",
+          "id": "MSLIB_Set4_04488",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 16,
+          "n_skills": 4,
+          "pred_sha256_12": "1223c1bb7efd"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_2971.msrcp",
+          "id": "MSLIB_Set4_02971",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 38,
+          "n_skills": 4,
+          "pred_sha256_12": "d735f94eef61"
+        },
+        {
+          "zip": "MSLIB4.zip",
+          "filename": "MSLIB_Set4_3579.msrcp",
+          "id": "MSLIB_Set4_03579",
+          "subset": "Set4_Fresh",
+          "n_tasks": 30,
+          "n_workers": 72,
+          "n_skills": 4,
+          "pred_sha256_12": "6f1ff84b431d"
+        }
+      ],
+      "scanned": 62,
+      "skipped_duplicate_network": 12,
+      "excluded_non_canonical_entries": []
+    }
+  }
+}

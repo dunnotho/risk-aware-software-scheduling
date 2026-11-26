@@ -1,0 +1,31 @@
+Elapsed: 157.8s
+=== ABLATION 1: OOS IR UNDER Untolled_GNE_u0 a_pess (CODE) vs a_opt (CONSISTENT WITH 1H) ===
+Sample: 3 representative projects (MSLIB_Set1_01, MSLIB_Set1_06, MSLIB_Set1_10), 6 branches per (regime, lambda)
+
+-- tight lam=0 --
+  NamedModeCap                         | Code(a_pess): JointIR= 0/6, TH_reb= 3.94, LH_reb=18.64 || Consistent(a_opt): JointIR= 2/6, TH_reb= 0.00, LH_reb=22.00
+  NamedQuota_Plus_AdminBan             | Code(a_pess): JointIR= 0/6, TH_reb= 0.00, LH_reb=29.33 || Consistent(a_opt): JointIR= 0/6, TH_reb= 2.23, LH_reb=33.96
+  NamedQuota_PersTax_NonNegTau_WBB_IR  | Code(a_pess): JointIR= 2/6, TH_reb= 4.92, LH_reb= 0.00 || Consistent(a_opt): JointIR= 2/6, TH_reb= 0.39, LH_reb= 1.03
+
+-- tight lam=1/4 --
+  NamedModeCap                         | Code(a_pess): JointIR= 0/6, TH_reb= 2.48, LH_reb=27.12 || Consistent(a_opt): JointIR= 1/6, TH_reb= 0.00, LH_reb=32.63
+  NamedQuota_Plus_AdminBan             | Code(a_pess): JointIR= 0/6, TH_reb= 0.00, LH_reb=34.61 || Consistent(a_opt): JointIR= 0/6, TH_reb= 3.08, LH_reb=40.96
+  NamedQuota_PersTax_NonNegTau_WBB_IR  | Code(a_pess): JointIR= 3/6, TH_reb= 6.31, LH_reb= 0.16 || Consistent(a_opt): JointIR= 1/6, TH_reb= 0.84, LH_reb= 2.44
+
+-- calibrated lam=0 --
+  NamedModeCap                         | Code(a_pess): JointIR= 0/6, TH_reb= 0.00, LH_reb=14.14 || Consistent(a_opt): JointIR= 0/6, TH_reb= 0.00, LH_reb=18.77
+  NamedQuota_Plus_AdminBan             | Code(a_pess): JointIR= 0/6, TH_reb= 0.00, LH_reb=14.83 || Consistent(a_opt): JointIR= 0/6, TH_reb= 2.23, LH_reb=19.46
+  NamedQuota_PersTax_NonNegTau_WBB_IR  | Code(a_pess): JointIR= 3/6, TH_reb= 3.20, LH_reb= 0.12 || Consistent(a_opt): JointIR= 0/6, TH_reb= 0.16, LH_reb= 2.21
+
+-- calibrated lam=1/4 --
+  NamedModeCap                         | Code(a_pess): JointIR= 0/6, TH_reb= 0.05, LH_reb=15.52 || Consistent(a_opt): JointIR= 0/6, TH_reb= 0.00, LH_reb=21.86
+  NamedQuota_Plus_AdminBan             | Code(a_pess): JointIR= 0/6, TH_reb= 0.00, LH_reb=16.49 || Consistent(a_opt): JointIR= 0/6, TH_reb= 3.08, LH_reb=22.84
+  NamedQuota_PersTax_NonNegTau_WBB_IR  | Code(a_pess): JointIR= 3/6, TH_reb= 3.70, LH_reb= 0.16 || Consistent(a_opt): JointIR= 0/6, TH_reb= 0.00, LH_reb= 2.74
+
+=== ABLATION 2: SOFT-CAP (pi_over=15 < c_exp=46) PHYSICAL CAP VIOLATION CHECK (Tight lam=0) ===
+  MSLIB_Set1_01 x=0: u_sf=0 B=2 sum_w=4 EXCESS=2 | u_nmc=0 | J_sf=63.10 vs J_nmc=54.78 (diff=+8.32)
+  MSLIB_Set1_06 x=0: u_sf=0 B=2 sum_w=2 EXCESS=0 | u_nmc=1 | J_sf=88.89 vs J_nmc=76.72 (diff=+12.16)
+  MSLIB_Set1_06 x=1: u_sf=0 B=2 sum_w=3 EXCESS=1 | u_nmc=1 | J_sf=80.65 vs J_nmc=86.12 (diff=-5.47)
+  MSLIB_Set1_10 x=0: u_sf=0 B=2 sum_w=3 EXCESS=1 | u_nmc=1 | J_sf=71.60 vs J_nmc=79.54 (diff=-7.94)
+  MSLIB_Set1_10 x=1: u_sf=1 B=4 sum_w=5 EXCESS=1 | u_nmc=1 | J_sf=92.32 vs J_nmc=96.13 (diff=-3.81)
+  Summary: Soft-Cap beats NMC on 3/5 available Tight lam=0 branches; of those, 3/3 VIOLATE physical capacity B(u) (excess > 0 with u_sf=0, paying pi_over=15 instead of c_exp=46)!
